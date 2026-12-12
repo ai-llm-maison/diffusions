@@ -1,0 +1,3671 @@
+{
+ "maj": "2026-12-12",
+ "genere_le": "2026-12-12 07:10",
+ "reseaux": [
+  "youtube",
+  "tiktok",
+  "instagram",
+  "facebook"
+ ],
+ "stats": {
+  "youtube": {
+   "publie": 109,
+   "a_faire": 21,
+   "suivi": 130,
+   "non_suivi": 0,
+   "vues": 2977
+  },
+  "tiktok": {
+   "publie": 101,
+   "a_faire": 21,
+   "suivi": 122,
+   "non_suivi": 8
+  },
+  "instagram": {
+   "publie": 85,
+   "a_faire": 37,
+   "suivi": 122,
+   "non_suivi": 8
+  },
+  "facebook": {
+   "publie": 0,
+   "a_faire": 0,
+   "suivi": 0,
+   "non_suivi": 130
+  }
+ },
+ "changements": {
+  "depuis": "2026-12-11 07:10",
+  "nouvelles_publications": [
+   {
+    "titre": "Digne-les-Bains 🍓 Chloé la Fraise — épisode 67 #Shorts",
+    "serie": "chloe",
+    "reseau": "instagram",
+    "date": null
+   },
+   {
+    "titre": "Bastia 🍓 Chloé la Fraise — épisode 66 #Shorts",
+    "serie": "chloe",
+    "reseau": "instagram",
+    "date": null
+   }
+  ],
+  "nouvelles_videos": [
+   {
+    "titre": "Chloé la Fraise - Épisode 83 - Chambéry",
+    "serie": "chloe"
+   }
+  ]
+ },
+ "lignes": [
+  {
+   "serie": "ambiances",
+   "series_nom": "La France en ambiances",
+   "titre": "Bordeaux — 1 minute d'ambiance (nuit d'orage, pluie et Garonne) #Shorts",
+   "duree_s": 77,
+   "region": "Bordeaux",
+   "type": "format court",
+   "reseaux": {
+    "youtube": {
+     "etat": "publie",
+     "date": "2026-11-29T17:41:47",
+     "vues": 353,
+     "duree_s": 77,
+     "url": "https://www.youtube.com/watch?v=pshIj7S3veY",
+     "titre": "Bordeaux — 1 minute d'ambiance (nuit d'orage, pluie et Garonne) #Shorts"
+    },
+    "tiktok": {
+     "etat": "a_faire"
+    },
+    "instagram": {
+     "etat": "a_faire"
+    },
+    "facebook": {
+     "etat": "non_suivi"
+    }
+   }
+  },
+  {
+   "serie": "ambiances",
+   "series_nom": "La France en ambiances",
+   "titre": "Alsace — 1 minute d'ambiance (village de Noël, neige et fenêtres chaudes) #Shorts",
+   "duree_s": 75,
+   "region": "Alsace",
+   "type": "format court",
+   "reseaux": {
+    "youtube": {
+     "etat": "publie",
+     "date": "2026-11-29T22:39:52",
+     "vues": 0,
+     "duree_s": 75,
+     "url": "https://www.youtube.com/watch?v=dWIDrDkvafg",
+     "titre": "Alsace — 1 minute d'ambiance (village de Noël, neige et fenêtres chaudes) #Shorts"
+    },
+    "tiktok": {
+     "etat": "a_faire"
+    },
+    "instagram": {
+     "etat": "a_faire"
+    },
+    "facebook": {
+     "etat": "non_suivi"
+    }
+   }
+  },
+  {
+   "serie": "ambiances",
+   "series_nom": "La France en ambiances",
+   "titre": "Nuit de tempête en Bretagne — 30 minutes (océan, pluie, feu de bois)",
+   "duree_s": 1801,
+   "region": "Bretagne",
+   "type": "film long",
+   "reseaux": {
+    "youtube": {
+     "etat": "publie",
+     "date": "2026-09-24T18:02:46",
+     "vues": 26,
+     "duree_s": 1801,
+     "url": "https://www.youtube.com/watch?v=JoEyC2agB4k",
+     "titre": "Nuit de tempête en Bretagne — 30 minutes (océan, pluie, feu de bois)"
+    },
+    "tiktok": {
+     "etat": "a_faire"
+    },
+    "instagram": {
+     "etat": "a_faire"
+    },
+    "facebook": {
+     "etat": "non_suivi"
+    }
+   }
+  },
+  {
+   "serie": "ambiances",
+   "series_nom": "La France en ambiances",
+   "titre": "Nuit de tempête en Bretagne — 1 minute d'ambiance (océan, pluie et feu de bois) #Shorts",
+   "duree_s": 48,
+   "region": "Bretagne",
+   "type": "format court",
+   "reseaux": {
+    "youtube": {
+     "etat": "publie",
+     "date": "2026-10-09T11:59:39",
+     "vues": 1176,
+     "duree_s": 48,
+     "url": "https://www.youtube.com/watch?v=9RjM9VtBToE",
+     "titre": "Nuit de tempête en Bretagne — 1 minute d'ambiance (océan, pluie et feu de bois) #Shorts"
+    },
+    "tiktok": {
+     "etat": "a_faire"
+    },
+    "instagram": {
+     "etat": "a_faire"
+    },
+    "facebook": {
+     "etat": "non_suivi"
+    }
+   }
+  },
+  {
+   "serie": "ambiances",
+   "series_nom": "La France en ambiances",
+   "titre": "Bretagne — verticale 76 s (prête, pas diffusée)",
+   "duree_s": 76,
+   "region": "Bretagne",
+   "type": "verticale longue",
+   "reseaux": {
+    "youtube": {
+     "etat": "a_faire"
+    },
+    "tiktok": {
+     "etat": "a_faire"
+    },
+    "instagram": {
+     "etat": "a_faire"
+    },
+    "facebook": {
+     "etat": "non_suivi"
+    }
+   }
+  },
+  {
+   "serie": "ambiances",
+   "series_nom": "La France en ambiances",
+   "titre": "Camargue — 2 heures (flamants, roseaux et lumière rose)",
+   "duree_s": 7207,
+   "region": "Camargue",
+   "type": "film long",
+   "reseaux": {
+    "youtube": {
+     "etat": "publie",
+     "date": "2026-10-09T12:25:21",
+     "vues": 13,
+     "duree_s": 7207,
+     "url": "https://www.youtube.com/watch?v=eMxviboIQv4",
+     "titre": "Camargue — 2 heures (flamants, roseaux et lumière rose)"
+    },
+    "tiktok": {
+     "etat": "a_faire"
+    },
+    "instagram": {
+     "etat": "a_faire"
+    },
+    "facebook": {
+     "etat": "non_suivi"
+    }
+   }
+  },
+  {
+   "serie": "ambiances",
+   "series_nom": "La France en ambiances",
+   "titre": "Camargue — 30 minutes (flamants, roseaux et lumière rose)",
+   "duree_s": 1801,
+   "region": "Camargue",
+   "type": "film long",
+   "reseaux": {
+    "youtube": {
+     "etat": "publie",
+     "date": "2026-10-06T11:58:13",
+     "vues": 4,
+     "duree_s": 1801,
+     "url": "https://www.youtube.com/watch?v=JqjhXvQCDcA",
+     "titre": "Camargue — 30 minutes (flamants, roseaux et lumière rose)"
+    },
+    "tiktok": {
+     "etat": "a_faire"
+    },
+    "instagram": {
+     "etat": "a_faire"
+    },
+    "facebook": {
+     "etat": "non_suivi"
+    }
+   }
+  },
+  {
+   "serie": "ambiances",
+   "series_nom": "La France en ambiances",
+   "titre": "Camargue — 1 minute d'ambiance (étangs, roseaux et lumière rose) #Shorts",
+   "duree_s": 48,
+   "region": "Camargue",
+   "type": "format court",
+   "reseaux": {
+    "youtube": {
+     "etat": "publie",
+     "date": "2026-10-09T11:59:46",
+     "vues": 12,
+     "duree_s": 48,
+     "url": "https://www.youtube.com/watch?v=7Ab7ZZ_a67M",
+     "titre": "Camargue — 1 minute d'ambiance (étangs, roseaux et lumière rose) #Shorts"
+    },
+    "tiktok": {
+     "etat": "a_faire"
+    },
+    "instagram": {
+     "etat": "a_faire"
+    },
+    "facebook": {
+     "etat": "non_suivi"
+    }
+   }
+  },
+  {
+   "serie": "ambiances",
+   "series_nom": "La France en ambiances",
+   "titre": "Camargue — verticale 76 s (prête, pas diffusée)",
+   "duree_s": 76,
+   "region": "Camargue",
+   "type": "verticale longue",
+   "reseaux": {
+    "youtube": {
+     "etat": "a_faire"
+    },
+    "tiktok": {
+     "etat": "a_faire"
+    },
+    "instagram": {
+     "etat": "a_faire"
+    },
+    "facebook": {
+     "etat": "non_suivi"
+    }
+   }
+  },
+  {
+   "serie": "ambiances",
+   "series_nom": "La France en ambiances",
+   "titre": "Cévennes — 30 minutes (pierres, châtaigniers, brume et rivière)",
+   "duree_s": 1801,
+   "region": "Cévennes",
+   "type": "film long",
+   "reseaux": {
+    "youtube": {
+     "etat": "publie",
+     "date": "2026-09-28T19:46:42",
+     "vues": 4,
+     "duree_s": 1801,
+     "url": "https://www.youtube.com/watch?v=LpPu1lb4zlk",
+     "titre": "Cévennes — 30 minutes (pierres, châtaigniers, brume et rivière)"
+    },
+    "tiktok": {
+     "etat": "a_faire"
+    },
+    "instagram": {
+     "etat": "a_faire"
+    },
+    "facebook": {
+     "etat": "non_suivi"
+    }
+   }
+  },
+  {
+   "serie": "ambiances",
+   "series_nom": "La France en ambiances",
+   "titre": "Cévennes — 1 minute d'ambiance (pierres, châtaigniers, brume et rivière) #Shorts",
+   "duree_s": 48,
+   "region": "Cévennes",
+   "type": "format court",
+   "reseaux": {
+    "youtube": {
+     "etat": "publie",
+     "date": "2026-10-09T11:59:47",
+     "vues": 4,
+     "duree_s": 48,
+     "url": "https://www.youtube.com/watch?v=MpuaVqvyki4",
+     "titre": "Cévennes — 1 minute d'ambiance (pierres, châtaigniers, brume et rivière) #Shorts"
+    },
+    "tiktok": {
+     "etat": "a_faire"
+    },
+    "instagram": {
+     "etat": "a_faire"
+    },
+    "facebook": {
+     "etat": "non_suivi"
+    }
+   }
+  },
+  {
+   "serie": "ambiances",
+   "series_nom": "La France en ambiances",
+   "titre": "Cévennes — verticale 76 s (prête, pas diffusée)",
+   "duree_s": 76,
+   "region": "Cévennes",
+   "type": "verticale longue",
+   "reseaux": {
+    "youtube": {
+     "etat": "a_faire"
+    },
+    "tiktok": {
+     "etat": "a_faire"
+    },
+    "instagram": {
+     "etat": "a_faire"
+    },
+    "facebook": {
+     "etat": "non_suivi"
+    }
+   }
+  },
+  {
+   "serie": "ambiances",
+   "series_nom": "La France en ambiances",
+   "titre": "Jura — 30 minutes (lacs, brume, forêts et cascades)",
+   "duree_s": 1801,
+   "region": "Jura",
+   "type": "film long",
+   "reseaux": {
+    "youtube": {
+     "etat": "publie",
+     "date": "2026-10-04T13:14:34",
+     "vues": 14,
+     "duree_s": 1801,
+     "url": "https://www.youtube.com/watch?v=1F5m7MQKGGQ",
+     "titre": "Jura — 30 minutes (lacs, brume, forêts et cascades)"
+    },
+    "tiktok": {
+     "etat": "a_faire"
+    },
+    "instagram": {
+     "etat": "a_faire"
+    },
+    "facebook": {
+     "etat": "non_suivi"
+    }
+   }
+  },
+  {
+   "serie": "ambiances",
+   "series_nom": "La France en ambiances",
+   "titre": "Jura — 1 minute d'ambiance (lacs, brume, forêts et cascades) #Shorts",
+   "duree_s": 48,
+   "region": "Jura",
+   "type": "format court",
+   "reseaux": {
+    "youtube": {
+     "etat": "publie",
+     "date": "2026-10-23T08:38:38",
+     "vues": 155,
+     "duree_s": 48,
+     "url": "https://www.youtube.com/watch?v=TWlBGFWIZh4",
+     "titre": "Jura — 1 minute d'ambiance (lacs, brume, forêts et cascades) #Shorts"
+    },
+    "tiktok": {
+     "etat": "a_faire"
+    },
+    "instagram": {
+     "etat": "a_faire"
+    },
+    "facebook": {
+     "etat": "non_suivi"
+    }
+   }
+  },
+  {
+   "serie": "ambiances",
+   "series_nom": "La France en ambiances",
+   "titre": "Jura — verticale 76 s (prête, pas diffusée)",
+   "duree_s": 76,
+   "region": "Jura",
+   "type": "verticale longue",
+   "reseaux": {
+    "youtube": {
+     "etat": "a_faire"
+    },
+    "tiktok": {
+     "etat": "a_faire"
+    },
+    "instagram": {
+     "etat": "a_faire"
+    },
+    "facebook": {
+     "etat": "non_suivi"
+    }
+   }
+  },
+  {
+   "serie": "ambiances",
+   "series_nom": "La France en ambiances",
+   "titre": "Verdon — 30 minutes (gorges, lavande et eau turquoise)",
+   "duree_s": 1801,
+   "region": "Verdon",
+   "type": "film long",
+   "reseaux": {
+    "youtube": {
+     "etat": "publie",
+     "date": "2026-09-30T20:22:56",
+     "vues": 3,
+     "duree_s": 1801,
+     "url": "https://www.youtube.com/watch?v=IPwYKeBWueE",
+     "titre": "Verdon — 30 minutes (gorges, lavande et eau turquoise)"
+    },
+    "tiktok": {
+     "etat": "a_faire"
+    },
+    "instagram": {
+     "etat": "a_faire"
+    },
+    "facebook": {
+     "etat": "non_suivi"
+    }
+   }
+  },
+  {
+   "serie": "ambiances",
+   "series_nom": "La France en ambiances",
+   "titre": "Verdon — 1 minute d'ambiance (gorges, lavande et eau turquoise) #Shorts",
+   "duree_s": 48,
+   "region": "Verdon",
+   "type": "format court",
+   "reseaux": {
+    "youtube": {
+     "etat": "publie",
+     "date": "2026-10-09T11:59:36",
+     "vues": 54,
+     "duree_s": 48,
+     "url": "https://www.youtube.com/watch?v=3KPLpEQb-4s",
+     "titre": "Verdon — 1 minute d'ambiance (gorges, lavande et eau turquoise) #Shorts"
+    },
+    "tiktok": {
+     "etat": "a_faire"
+    },
+    "instagram": {
+     "etat": "a_faire"
+    },
+    "facebook": {
+     "etat": "non_suivi"
+    }
+   }
+  },
+  {
+   "serie": "ambiances",
+   "series_nom": "La France en ambiances",
+   "titre": "Verdon — verticale 76 s (prête, pas diffusée)",
+   "duree_s": 76,
+   "region": "Verdon",
+   "type": "verticale longue",
+   "reseaux": {
+    "youtube": {
+     "etat": "a_faire"
+    },
+    "tiktok": {
+     "etat": "a_faire"
+    },
+    "instagram": {
+     "etat": "a_faire"
+    },
+    "facebook": {
+     "etat": "non_suivi"
+    }
+   }
+  },
+  {
+   "serie": "ambiances",
+   "series_nom": "La France en ambiances",
+   "titre": "Vosges — 37 minutes (sapins, brume et lacs d'altitude)",
+   "duree_s": 2263,
+   "region": "Vosges",
+   "type": "film long",
+   "reseaux": {
+    "youtube": {
+     "etat": "publie",
+     "date": "2026-10-23T21:47:47",
+     "vues": 1,
+     "duree_s": 2263,
+     "url": "https://www.youtube.com/watch?v=oLdrRKivN80",
+     "titre": "Vosges — 37 minutes (sapins, brume et lacs d'altitude)"
+    },
+    "tiktok": {
+     "etat": "a_faire"
+    },
+    "instagram": {
+     "etat": "a_faire"
+    },
+    "facebook": {
+     "etat": "non_suivi"
+    }
+   }
+  },
+  {
+   "serie": "ambiances",
+   "series_nom": "La France en ambiances",
+   "titre": "Vosges — 1 minute d'ambiance (sapins, brume et lacs d'altitude) #Shorts",
+   "duree_s": 48,
+   "region": "Vosges",
+   "type": "format court",
+   "reseaux": {
+    "youtube": {
+     "etat": "publie",
+     "date": "2026-10-23T22:35:11",
+     "vues": 48,
+     "duree_s": 48,
+     "url": "https://www.youtube.com/watch?v=NpOGHk3orBY",
+     "titre": "Vosges — 1 minute d'ambiance (sapins, brume et lacs d'altitude) #Shorts"
+    },
+    "tiktok": {
+     "etat": "a_faire"
+    },
+    "instagram": {
+     "etat": "a_faire"
+    },
+    "facebook": {
+     "etat": "non_suivi"
+    }
+   }
+  },
+  {
+   "serie": "ambiances",
+   "series_nom": "La France en ambiances",
+   "titre": "Vosges — verticale 76 s (prête, pas diffusée)",
+   "duree_s": 76,
+   "region": "Vosges",
+   "type": "verticale longue",
+   "reseaux": {
+    "youtube": {
+     "etat": "a_faire"
+    },
+    "tiktok": {
+     "etat": "a_faire"
+    },
+    "instagram": {
+     "etat": "a_faire"
+    },
+    "facebook": {
+     "etat": "non_suivi"
+    }
+   }
+  },
+  {
+   "serie": "chloe",
+   "series_nom": "Chloé la Fraise",
+   "titre": "Mâcon 🍓 Chloé la Fraise — épisode 68 #Shorts",
+   "duree_s": 70,
+   "episode": 68,
+   "type": "episode",
+   "reseaux": {
+    "youtube": {
+     "etat": "publie",
+     "date": "2026-11-29T17:01:18",
+     "vues": 1,
+     "duree_s": 70,
+     "url": "https://www.youtube.com/watch?v=oRwJQTRxkh0",
+     "titre": "Mâcon 🍓 Chloé la Fraise — épisode 68 #Shorts"
+    },
+    "tiktok": {
+     "etat": "publie",
+     "date": null
+    },
+    "instagram": {
+     "etat": "a_faire"
+    },
+    "facebook": {
+     "etat": "non_suivi"
+    }
+   }
+  },
+  {
+   "serie": "chloe",
+   "series_nom": "Chloé la Fraise",
+   "titre": "Digne-les-Bains 🍓 Chloé la Fraise — épisode 67 #Shorts",
+   "duree_s": 75,
+   "episode": 67,
+   "type": "episode",
+   "reseaux": {
+    "youtube": {
+     "etat": "publie",
+     "date": "2026-11-28T17:01:16",
+     "vues": 0,
+     "duree_s": 75,
+     "url": "https://www.youtube.com/watch?v=gy22qfOJn3I",
+     "titre": "Digne-les-Bains 🍓 Chloé la Fraise — épisode 67 #Shorts"
+    },
+    "tiktok": {
+     "etat": "publie",
+     "date": null
+    },
+    "instagram": {
+     "etat": "publie",
+     "date": null
+    },
+    "facebook": {
+     "etat": "non_suivi"
+    }
+   }
+  },
+  {
+   "serie": "chloe",
+   "series_nom": "Chloé la Fraise",
+   "titre": "Bastia 🍓 Chloé la Fraise — épisode 66 #Shorts",
+   "duree_s": 72,
+   "episode": 66,
+   "type": "episode",
+   "reseaux": {
+    "youtube": {
+     "etat": "publie",
+     "date": "2026-11-27T17:01:16",
+     "vues": 92,
+     "duree_s": 72,
+     "url": "https://www.youtube.com/watch?v=hlkvOyfrUdo",
+     "titre": "Bastia 🍓 Chloé la Fraise — épisode 66 #Shorts"
+    },
+    "tiktok": {
+     "etat": "publie",
+     "date": null
+    },
+    "instagram": {
+     "etat": "publie",
+     "date": null
+    },
+    "facebook": {
+     "etat": "non_suivi"
+    }
+   }
+  },
+  {
+   "serie": "chloe",
+   "series_nom": "Chloé la Fraise",
+   "titre": "Ajaccio 🍓 Chloé la Fraise — épisode 65 #Shorts",
+   "duree_s": 74,
+   "episode": 65,
+   "type": "episode",
+   "reseaux": {
+    "youtube": {
+     "etat": "publie",
+     "date": "2026-11-26T17:01:14",
+     "vues": 8,
+     "duree_s": 74,
+     "url": "https://www.youtube.com/watch?v=iU-O8DpvWFY",
+     "titre": "Ajaccio 🍓 Chloé la Fraise — épisode 65 #Shorts"
+    },
+    "tiktok": {
+     "etat": "publie",
+     "date": null
+    },
+    "instagram": {
+     "etat": "publie",
+     "date": null
+    },
+    "facebook": {
+     "etat": "non_suivi"
+    }
+   }
+  },
+  {
+   "serie": "chloe",
+   "series_nom": "Chloé la Fraise",
+   "titre": "Nice 🍓 Chloé la Fraise — épisode 64 #Shorts",
+   "duree_s": 72,
+   "episode": 64,
+   "type": "episode",
+   "reseaux": {
+    "youtube": {
+     "etat": "publie",
+     "date": "2026-11-25T17:01:26",
+     "vues": 4,
+     "duree_s": 72,
+     "url": "https://www.youtube.com/watch?v=4rswkhP167A",
+     "titre": "Nice 🍓 Chloé la Fraise — épisode 64 #Shorts"
+    },
+    "tiktok": {
+     "etat": "publie",
+     "date": null
+    },
+    "instagram": {
+     "etat": "publie",
+     "date": null
+    },
+    "facebook": {
+     "etat": "non_suivi"
+    }
+   }
+  },
+  {
+   "serie": "chloe",
+   "series_nom": "Chloé la Fraise",
+   "titre": "Tarbes 🍓 Chloé la Fraise — épisode 63 #Shorts",
+   "duree_s": 76,
+   "episode": 63,
+   "type": "episode",
+   "reseaux": {
+    "youtube": {
+     "etat": "publie",
+     "date": "2026-11-24T17:01:13",
+     "vues": 8,
+     "duree_s": 76,
+     "url": "https://www.youtube.com/watch?v=mNyGZybPmTY",
+     "titre": "Tarbes 🍓 Chloé la Fraise — épisode 63 #Shorts"
+    },
+    "tiktok": {
+     "etat": "publie",
+     "date": null
+    },
+    "instagram": {
+     "etat": "publie",
+     "date": null
+    },
+    "facebook": {
+     "etat": "non_suivi"
+    }
+   }
+  },
+  {
+   "serie": "chloe",
+   "series_nom": "Chloé la Fraise",
+   "titre": "Cayenne 🍓 Chloé la Fraise — épisode 62 #Shorts",
+   "duree_s": 71,
+   "episode": 62,
+   "type": "episode",
+   "reseaux": {
+    "youtube": {
+     "etat": "publie",
+     "date": "2026-11-23T17:01:02",
+     "vues": 0,
+     "duree_s": 71,
+     "url": "https://www.youtube.com/watch?v=CeVaWrKqSOs",
+     "titre": "Cayenne 🍓 Chloé la Fraise — épisode 62 #Shorts"
+    },
+    "tiktok": {
+     "etat": "publie",
+     "date": null
+    },
+    "instagram": {
+     "etat": "publie",
+     "date": null
+    },
+    "facebook": {
+     "etat": "non_suivi"
+    }
+   }
+  },
+  {
+   "serie": "chloe",
+   "series_nom": "Chloé la Fraise",
+   "titre": "Foix 🍓 Chloé la Fraise — épisode 61 #Shorts",
+   "duree_s": 73,
+   "episode": 61,
+   "type": "episode",
+   "reseaux": {
+    "youtube": {
+     "etat": "publie",
+     "date": "2026-11-22T17:01:06",
+     "vues": 0,
+     "duree_s": 73,
+     "url": "https://www.youtube.com/watch?v=Md3_qkSVaik",
+     "titre": "Foix 🍓 Chloé la Fraise — épisode 61 #Shorts"
+    },
+    "tiktok": {
+     "etat": "publie",
+     "date": null
+    },
+    "instagram": {
+     "etat": "publie",
+     "date": null
+    },
+    "facebook": {
+     "etat": "non_suivi"
+    }
+   }
+  },
+  {
+   "serie": "chloe",
+   "series_nom": "Chloé la Fraise",
+   "titre": "Perpignan 🍓 Chloé la Fraise — épisode 60 #Shorts",
+   "duree_s": 73,
+   "episode": 60,
+   "type": "episode",
+   "reseaux": {
+    "youtube": {
+     "etat": "publie",
+     "date": "2026-11-21T17:00:56",
+     "vues": 6,
+     "duree_s": 73,
+     "url": "https://www.youtube.com/watch?v=EnAej92rL5k",
+     "titre": "Perpignan 🍓 Chloé la Fraise — épisode 60 #Shorts"
+    },
+    "tiktok": {
+     "etat": "publie",
+     "date": null
+    },
+    "instagram": {
+     "etat": "publie",
+     "date": null
+    },
+    "facebook": {
+     "etat": "non_suivi"
+    }
+   }
+  },
+  {
+   "serie": "chloe",
+   "series_nom": "Chloé la Fraise",
+   "titre": "Pau 🍓 Chloé la Fraise — épisode 59 #Shorts",
+   "duree_s": 79,
+   "episode": 59,
+   "type": "episode",
+   "reseaux": {
+    "youtube": {
+     "etat": "publie",
+     "date": "2026-11-20T17:01:08",
+     "vues": 25,
+     "duree_s": 79,
+     "url": "https://www.youtube.com/watch?v=m7hkc4Iaphs",
+     "titre": "Pau 🍓 Chloé la Fraise — épisode 59 #Shorts"
+    },
+    "tiktok": {
+     "etat": "publie",
+     "date": null
+    },
+    "instagram": {
+     "etat": "publie",
+     "date": null
+    },
+    "facebook": {
+     "etat": "non_suivi"
+    }
+   }
+  },
+  {
+   "serie": "chloe",
+   "series_nom": "Chloé la Fraise",
+   "titre": "Montauban 🍓 Chloé la Fraise — épisode 58 #Shorts",
+   "duree_s": 71,
+   "episode": 58,
+   "type": "episode",
+   "reseaux": {
+    "youtube": {
+     "etat": "publie",
+     "date": "2026-11-19T17:01:25",
+     "vues": 9,
+     "duree_s": 71,
+     "url": "https://www.youtube.com/watch?v=AjIsEK7zmNU",
+     "titre": "Montauban 🍓 Chloé la Fraise — épisode 58 #Shorts"
+    },
+    "tiktok": {
+     "etat": "publie",
+     "date": null
+    },
+    "instagram": {
+     "etat": "publie",
+     "date": null
+    },
+    "facebook": {
+     "etat": "non_suivi"
+    }
+   }
+  },
+  {
+   "serie": "chloe",
+   "series_nom": "Chloé la Fraise",
+   "titre": "Carcassonne 🍓 Chloé la Fraise — épisode 57 #Shorts",
+   "duree_s": 75,
+   "episode": 57,
+   "type": "episode",
+   "reseaux": {
+    "youtube": {
+     "etat": "publie",
+     "date": "2026-11-18T17:01:00",
+     "vues": 2,
+     "duree_s": 75,
+     "url": "https://www.youtube.com/watch?v=fM71yk13Aow",
+     "titre": "Carcassonne 🍓 Chloé la Fraise — épisode 57 #Shorts"
+    },
+    "tiktok": {
+     "etat": "publie",
+     "date": null
+    },
+    "instagram": {
+     "etat": "publie",
+     "date": null
+    },
+    "facebook": {
+     "etat": "non_suivi"
+    }
+   }
+  },
+  {
+   "serie": "chloe",
+   "series_nom": "Chloé la Fraise",
+   "titre": "Rodez 🍓 Chloé la Fraise — épisode 56 #Shorts",
+   "duree_s": 71,
+   "episode": 56,
+   "type": "episode",
+   "reseaux": {
+    "youtube": {
+     "etat": "publie",
+     "date": "2026-11-17T17:02:07",
+     "vues": 0,
+     "duree_s": 71,
+     "url": "https://www.youtube.com/watch?v=EkfPtQ_irk8",
+     "titre": "Rodez 🍓 Chloé la Fraise — épisode 56 #Shorts"
+    },
+    "tiktok": {
+     "etat": "publie",
+     "date": null
+    },
+    "instagram": {
+     "etat": "publie",
+     "date": null
+    },
+    "facebook": {
+     "etat": "non_suivi"
+    }
+   }
+  },
+  {
+   "serie": "chloe",
+   "series_nom": "Chloé la Fraise",
+   "titre": "Albi 🍓 Chloé la Fraise — épisode 55 #Shorts",
+   "duree_s": 83,
+   "episode": 55,
+   "type": "episode",
+   "reseaux": {
+    "youtube": {
+     "etat": "publie",
+     "date": "2026-11-16T17:01:22",
+     "vues": 9,
+     "duree_s": 83,
+     "url": "https://www.youtube.com/watch?v=NB8--5zTEgY",
+     "titre": "Albi 🍓 Chloé la Fraise — épisode 55 #Shorts"
+    },
+    "tiktok": {
+     "etat": "publie",
+     "date": null
+    },
+    "instagram": {
+     "etat": "publie",
+     "date": null
+    },
+    "facebook": {
+     "etat": "non_suivi"
+    }
+   }
+  },
+  {
+   "serie": "chloe",
+   "series_nom": "Chloé la Fraise",
+   "titre": "Cahors 🍓 Chloé la Fraise — épisode 54 #Shorts",
+   "duree_s": 71,
+   "episode": 54,
+   "type": "episode",
+   "reseaux": {
+    "youtube": {
+     "etat": "publie",
+     "date": "2026-11-15T17:01:31",
+     "vues": 4,
+     "duree_s": 71,
+     "url": "https://www.youtube.com/watch?v=xyVL13cT_mY",
+     "titre": "Cahors 🍓 Chloé la Fraise — épisode 54 #Shorts"
+    },
+    "tiktok": {
+     "etat": "publie",
+     "date": null
+    },
+    "instagram": {
+     "etat": "publie",
+     "date": null
+    },
+    "facebook": {
+     "etat": "non_suivi"
+    }
+   }
+  },
+  {
+   "serie": "chloe",
+   "series_nom": "Chloé la Fraise",
+   "titre": "Agen 🍓 Chloé la Fraise — épisode 53 #Shorts",
+   "duree_s": 68,
+   "episode": 53,
+   "type": "episode",
+   "reseaux": {
+    "youtube": {
+     "etat": "publie",
+     "date": "2026-11-14T17:01:23",
+     "vues": 9,
+     "duree_s": 68,
+     "url": "https://www.youtube.com/watch?v=mcV7IVpKvWM",
+     "titre": "Agen 🍓 Chloé la Fraise — épisode 53 #Shorts"
+    },
+    "tiktok": {
+     "etat": "publie",
+     "date": null
+    },
+    "instagram": {
+     "etat": "publie",
+     "date": null
+    },
+    "facebook": {
+     "etat": "non_suivi"
+    }
+   }
+  },
+  {
+   "serie": "chloe",
+   "series_nom": "Chloé la Fraise",
+   "titre": "Périgueux 🍓 Chloé la Fraise — épisode 52 #Shorts",
+   "duree_s": 65,
+   "episode": 52,
+   "type": "episode",
+   "reseaux": {
+    "youtube": {
+     "etat": "publie",
+     "date": "2026-11-13T17:00:52",
+     "vues": 2,
+     "duree_s": 65,
+     "url": "https://www.youtube.com/watch?v=m0ef0fH9g6k",
+     "titre": "Périgueux 🍓 Chloé la Fraise — épisode 52 #Shorts"
+    },
+    "tiktok": {
+     "etat": "publie",
+     "date": null
+    },
+    "instagram": {
+     "etat": "publie",
+     "date": null
+    },
+    "facebook": {
+     "etat": "non_suivi"
+    }
+   }
+  },
+  {
+   "serie": "chloe",
+   "series_nom": "Chloé la Fraise",
+   "titre": "Angoulême 🍓 Chloé la Fraise — épisode 51 #Shorts",
+   "duree_s": 74,
+   "episode": 51,
+   "type": "episode",
+   "reseaux": {
+    "youtube": {
+     "etat": "publie",
+     "date": "2026-11-12T17:00:30",
+     "vues": 9,
+     "duree_s": 74,
+     "url": "https://www.youtube.com/watch?v=JxoUT4BGkB0",
+     "titre": "Angoulême 🍓 Chloé la Fraise — épisode 51 #Shorts"
+    },
+    "tiktok": {
+     "etat": "publie",
+     "date": null
+    },
+    "instagram": {
+     "etat": "publie",
+     "date": null
+    },
+    "facebook": {
+     "etat": "non_suivi"
+    }
+   }
+  },
+  {
+   "serie": "chloe",
+   "series_nom": "Chloé la Fraise",
+   "titre": "Guéret 🍓 Chloé la Fraise — épisode 50 #Shorts",
+   "duree_s": 80,
+   "episode": 50,
+   "type": "episode",
+   "reseaux": {
+    "youtube": {
+     "etat": "publie",
+     "date": "2026-11-11T17:01:28",
+     "vues": 7,
+     "duree_s": 80,
+     "url": "https://www.youtube.com/watch?v=9N8QTKzGb6E",
+     "titre": "Guéret 🍓 Chloé la Fraise — épisode 50 #Shorts"
+    },
+    "tiktok": {
+     "etat": "publie",
+     "date": null
+    },
+    "instagram": {
+     "etat": "publie",
+     "date": null
+    },
+    "facebook": {
+     "etat": "non_suivi"
+    }
+   }
+  },
+  {
+   "serie": "chloe",
+   "series_nom": "Chloé la Fraise",
+   "titre": "Châteauroux 🍓 Chloé la Fraise — épisode 49 #Shorts",
+   "duree_s": 72,
+   "episode": 49,
+   "type": "episode",
+   "reseaux": {
+    "youtube": {
+     "etat": "publie",
+     "date": "2026-11-10T17:00:52",
+     "vues": 7,
+     "duree_s": 72,
+     "url": "https://www.youtube.com/watch?v=dR095ybaolM",
+     "titre": "Châteauroux 🍓 Chloé la Fraise — épisode 49 #Shorts"
+    },
+    "tiktok": {
+     "etat": "publie",
+     "date": null
+    },
+    "instagram": {
+     "etat": "publie",
+     "date": null
+    },
+    "facebook": {
+     "etat": "non_suivi"
+    }
+   }
+  },
+  {
+   "serie": "chloe",
+   "series_nom": "Chloé la Fraise",
+   "titre": "Chloé la Fraise — 25 villes, 25 fruits (compilation, 27 min)",
+   "duree_s": 1617,
+   "episode": null,
+   "type": "compilation",
+   "reseaux": {
+    "youtube": {
+     "etat": "publie",
+     "date": "2026-11-09T18:40:41",
+     "vues": 2,
+     "duree_s": 1617,
+     "url": "https://www.youtube.com/watch?v=AoRXIZPOWZw",
+     "titre": "Chloé la Fraise — 25 villes, 25 fruits (compilation, 27 min)"
+    },
+    "tiktok": {
+     "etat": "non_suivi"
+    },
+    "instagram": {
+     "etat": "non_suivi"
+    },
+    "facebook": {
+     "etat": "non_suivi"
+    }
+   }
+  },
+  {
+   "serie": "chloe",
+   "series_nom": "Chloé la Fraise",
+   "titre": "Blois 🍓 Chloé la Fraise — épisode 48 #Shorts",
+   "duree_s": 70,
+   "episode": 48,
+   "type": "episode",
+   "reseaux": {
+    "youtube": {
+     "etat": "publie",
+     "date": "2026-11-09T17:00:54",
+     "vues": 5,
+     "duree_s": 70,
+     "url": "https://www.youtube.com/watch?v=i_SNVKba9WM",
+     "titre": "Blois 🍓 Chloé la Fraise — épisode 48 #Shorts"
+    },
+    "tiktok": {
+     "etat": "publie",
+     "date": null
+    },
+    "instagram": {
+     "etat": "publie",
+     "date": null
+    },
+    "facebook": {
+     "etat": "non_suivi"
+    }
+   }
+  },
+  {
+   "serie": "chloe",
+   "series_nom": "Chloé la Fraise",
+   "titre": "Chartres 🍓 Chloé la Fraise — épisode 47 #Shorts",
+   "duree_s": 73,
+   "episode": 47,
+   "type": "episode",
+   "reseaux": {
+    "youtube": {
+     "etat": "publie",
+     "date": "2026-11-08T17:00:59",
+     "vues": 8,
+     "duree_s": 73,
+     "url": "https://www.youtube.com/watch?v=PErcrn71ttk",
+     "titre": "Chartres 🍓 Chloé la Fraise — épisode 47 #Shorts"
+    },
+    "tiktok": {
+     "etat": "publie",
+     "date": null
+    },
+    "instagram": {
+     "etat": "publie",
+     "date": null
+    },
+    "facebook": {
+     "etat": "non_suivi"
+    }
+   }
+  },
+  {
+   "serie": "chloe",
+   "series_nom": "Chloé la Fraise",
+   "titre": "Chloé la Fraise - Épisode 46 - Alençon 🍓 #Shorts",
+   "duree_s": 70,
+   "episode": 46,
+   "type": "episode",
+   "reseaux": {
+    "youtube": {
+     "etat": "publie",
+     "date": "2026-11-06T17:00:30",
+     "vues": 3,
+     "duree_s": 70,
+     "url": "https://www.youtube.com/watch?v=q7nba7xQNok",
+     "titre": "Chloé la Fraise - Épisode 46 - Alençon 🍓 #Shorts"
+    },
+    "tiktok": {
+     "etat": "publie",
+     "date": null
+    },
+    "instagram": {
+     "etat": "publie",
+     "date": null
+    },
+    "facebook": {
+     "etat": "non_suivi"
+    }
+   }
+  },
+  {
+   "serie": "chloe",
+   "series_nom": "Chloé la Fraise",
+   "titre": "Chloé la Fraise - Épisode 45 - Évreux 🍓 #Shorts",
+   "duree_s": 76,
+   "episode": 45,
+   "type": "episode",
+   "reseaux": {
+    "youtube": {
+     "etat": "publie",
+     "date": "2026-11-05T17:00:42",
+     "vues": 1,
+     "duree_s": 76,
+     "url": "https://www.youtube.com/watch?v=1wcUfxrVZD8",
+     "titre": "Chloé la Fraise - Épisode 45 - Évreux 🍓 #Shorts"
+    },
+    "tiktok": {
+     "etat": "publie",
+     "date": null
+    },
+    "instagram": {
+     "etat": "publie",
+     "date": null
+    },
+    "facebook": {
+     "etat": "non_suivi"
+    }
+   }
+  },
+  {
+   "serie": "chloe",
+   "series_nom": "Chloé la Fraise",
+   "titre": "Chloé la Fraise - Épisode 44 - Beauvais 🍓 #Shorts",
+   "duree_s": 72,
+   "episode": 44,
+   "type": "episode",
+   "reseaux": {
+    "youtube": {
+     "etat": "publie",
+     "date": "2026-11-04T17:01:19",
+     "vues": 6,
+     "duree_s": 72,
+     "url": "https://www.youtube.com/watch?v=xsKUnKKGDPY",
+     "titre": "Chloé la Fraise - Épisode 44 - Beauvais 🍓 #Shorts"
+    },
+    "tiktok": {
+     "etat": "publie",
+     "date": null
+    },
+    "instagram": {
+     "etat": "publie",
+     "date": null
+    },
+    "facebook": {
+     "etat": "non_suivi"
+    }
+   }
+  },
+  {
+   "serie": "chloe",
+   "series_nom": "Chloé la Fraise",
+   "titre": "Chloé la Fraise - Épisode 43 - Laon 🍓 #Shorts",
+   "duree_s": 75,
+   "episode": 43,
+   "type": "episode",
+   "reseaux": {
+    "youtube": {
+     "etat": "publie",
+     "date": "2026-11-03T17:01:11",
+     "vues": 3,
+     "duree_s": 75,
+     "url": "https://www.youtube.com/watch?v=1Q4nmQQ6pSs",
+     "titre": "Chloé la Fraise - Épisode 43 - Laon 🍓 #Shorts"
+    },
+    "tiktok": {
+     "etat": "publie",
+     "date": null
+    },
+    "instagram": {
+     "etat": "publie",
+     "date": null
+    },
+    "facebook": {
+     "etat": "non_suivi"
+    }
+   }
+  },
+  {
+   "serie": "chloe",
+   "series_nom": "Chloé la Fraise",
+   "titre": "Chloé la Fraise - Épisode 42 - Charleville-Mézières 🍓 #Shorts",
+   "duree_s": 71,
+   "episode": 42,
+   "type": "episode",
+   "reseaux": {
+    "youtube": {
+     "etat": "publie",
+     "date": "2026-11-02T17:01:48",
+     "vues": 3,
+     "duree_s": 71,
+     "url": "https://www.youtube.com/watch?v=Y37OgS7SJ2U",
+     "titre": "Chloé la Fraise - Épisode 42 - Charleville-Mézières 🍓 #Shorts"
+    },
+    "tiktok": {
+     "etat": "publie",
+     "date": null
+    },
+    "instagram": {
+     "etat": "publie",
+     "date": null
+    },
+    "facebook": {
+     "etat": "non_suivi"
+    }
+   }
+  },
+  {
+   "serie": "chloe",
+   "series_nom": "Chloé la Fraise",
+   "titre": "Chloé la Fraise - Épisode 41 - Metz 🍓 #Shorts",
+   "duree_s": 74,
+   "episode": 41,
+   "type": "episode",
+   "reseaux": {
+    "youtube": {
+     "etat": "publie",
+     "date": "2026-11-01T17:01:04",
+     "vues": 2,
+     "duree_s": 74,
+     "url": "https://www.youtube.com/watch?v=66sIJdDSZOw",
+     "titre": "Chloé la Fraise - Épisode 41 - Metz 🍓 #Shorts"
+    },
+    "tiktok": {
+     "etat": "publie",
+     "date": null
+    },
+    "instagram": {
+     "etat": "publie",
+     "date": null
+    },
+    "facebook": {
+     "etat": "non_suivi"
+    }
+   }
+  },
+  {
+   "serie": "chloe",
+   "series_nom": "Chloé la Fraise",
+   "titre": "Chloé la Fraise - Épisode 40 - Strasbourg 🍓 #Shorts",
+   "duree_s": 70,
+   "episode": 40,
+   "type": "episode",
+   "reseaux": {
+    "youtube": {
+     "etat": "publie",
+     "date": "2026-10-31T17:01:00",
+     "vues": 5,
+     "duree_s": 70,
+     "url": "https://www.youtube.com/watch?v=3hYUP9ygDUE",
+     "titre": "Chloé la Fraise - Épisode 40 - Strasbourg 🍓 #Shorts"
+    },
+    "tiktok": {
+     "etat": "publie",
+     "date": null
+    },
+    "instagram": {
+     "etat": "publie",
+     "date": null
+    },
+    "facebook": {
+     "etat": "non_suivi"
+    }
+   }
+  },
+  {
+   "serie": "chloe",
+   "series_nom": "Chloé la Fraise",
+   "titre": "Chloé la Fraise - Épisode 39 - Colmar 🍓 #Shorts",
+   "duree_s": 80,
+   "episode": 39,
+   "type": "episode",
+   "reseaux": {
+    "youtube": {
+     "etat": "publie",
+     "date": "2026-10-30T19:00:35",
+     "vues": 0,
+     "duree_s": 80,
+     "url": "https://www.youtube.com/watch?v=VQFlF2aLxsA",
+     "titre": "Chloé la Fraise - Épisode 39 - Colmar 🍓 #Shorts"
+    },
+    "tiktok": {
+     "etat": "publie",
+     "date": null
+    },
+    "instagram": {
+     "etat": "publie",
+     "date": null
+    },
+    "facebook": {
+     "etat": "non_suivi"
+    }
+   }
+  },
+  {
+   "serie": "chloe",
+   "series_nom": "Chloé la Fraise",
+   "titre": "Chloé la Fraise - Épisode 38 - Épinal 🍓 #Shorts",
+   "duree_s": 70,
+   "episode": 38,
+   "type": "episode",
+   "reseaux": {
+    "youtube": {
+     "etat": "publie",
+     "date": "2026-10-29T19:00:36",
+     "vues": 13,
+     "duree_s": 70,
+     "url": "https://www.youtube.com/watch?v=qm5LcpdmR0M",
+     "titre": "Chloé la Fraise - Épisode 38 - Épinal 🍓 #Shorts"
+    },
+    "tiktok": {
+     "etat": "publie",
+     "date": null
+    },
+    "instagram": {
+     "etat": "publie",
+     "date": null
+    },
+    "facebook": {
+     "etat": "non_suivi"
+    }
+   }
+  },
+  {
+   "serie": "chloe",
+   "series_nom": "Chloé la Fraise",
+   "titre": "Chloé la Fraise - Épisode 39 - Colmar 🍓 #Shorts",
+   "duree_s": 80,
+   "episode": 39,
+   "type": "episode",
+   "reseaux": {
+    "youtube": {
+     "etat": "publie",
+     "date": "2026-10-29T17:01:05",
+     "vues": 7,
+     "duree_s": 80,
+     "url": "https://www.youtube.com/watch?v=NiZH_DM6BFU",
+     "titre": "Chloé la Fraise - Épisode 39 - Colmar 🍓 #Shorts"
+    },
+    "tiktok": {
+     "etat": "publie",
+     "date": null
+    },
+    "instagram": {
+     "etat": "publie",
+     "date": null
+    },
+    "facebook": {
+     "etat": "non_suivi"
+    }
+   }
+  },
+  {
+   "serie": "chloe",
+   "series_nom": "Chloé la Fraise",
+   "titre": "Chloé la Fraise - Épisode 37 - Bar-le-Duc 🍓 #Shorts",
+   "duree_s": 71,
+   "episode": 37,
+   "type": "episode",
+   "reseaux": {
+    "youtube": {
+     "etat": "publie",
+     "date": "2026-10-28T19:00:01",
+     "vues": 23,
+     "duree_s": 71,
+     "url": "https://www.youtube.com/watch?v=Xs_C5ke-lTM",
+     "titre": "Chloé la Fraise - Épisode 37 - Bar-le-Duc 🍓 #Shorts"
+    },
+    "tiktok": {
+     "etat": "publie",
+     "date": null
+    },
+    "instagram": {
+     "etat": "publie",
+     "date": null
+    },
+    "facebook": {
+     "etat": "non_suivi"
+    }
+   }
+  },
+  {
+   "serie": "chloe",
+   "series_nom": "Chloé la Fraise",
+   "titre": "Chloé la Fraise - Épisode 38 - Épinal 🍓 #Shorts",
+   "duree_s": 70,
+   "episode": 38,
+   "type": "episode",
+   "reseaux": {
+    "youtube": {
+     "etat": "publie",
+     "date": "2026-10-28T17:01:01",
+     "vues": 0,
+     "duree_s": 70,
+     "url": "https://www.youtube.com/watch?v=CbSHB1v7fHc",
+     "titre": "Chloé la Fraise - Épisode 38 - Épinal 🍓 #Shorts"
+    },
+    "tiktok": {
+     "etat": "publie",
+     "date": null
+    },
+    "instagram": {
+     "etat": "publie",
+     "date": null
+    },
+    "facebook": {
+     "etat": "non_suivi"
+    }
+   }
+  },
+  {
+   "serie": "chloe",
+   "series_nom": "Chloé la Fraise",
+   "titre": "Chloé la Fraise - Épisode 36 - Chaumont 🍓 #Shorts",
+   "duree_s": 69,
+   "episode": 36,
+   "type": "episode",
+   "reseaux": {
+    "youtube": {
+     "etat": "publie",
+     "date": "2026-10-27T19:00:18",
+     "vues": 0,
+     "duree_s": 69,
+     "url": "https://www.youtube.com/watch?v=gtChqA8AjjQ",
+     "titre": "Chloé la Fraise - Épisode 36 - Chaumont 🍓 #Shorts"
+    },
+    "tiktok": {
+     "etat": "publie",
+     "date": null
+    },
+    "instagram": {
+     "etat": "publie",
+     "date": null
+    },
+    "facebook": {
+     "etat": "non_suivi"
+    }
+   }
+  },
+  {
+   "serie": "chloe",
+   "series_nom": "Chloé la Fraise",
+   "titre": "Chloé la Fraise - Épisode 37 - Bar-le-Duc 🍓 #Shorts",
+   "duree_s": 71,
+   "episode": 37,
+   "type": "episode",
+   "reseaux": {
+    "youtube": {
+     "etat": "publie",
+     "date": "2026-10-27T17:00:58",
+     "vues": 1,
+     "duree_s": 71,
+     "url": "https://www.youtube.com/watch?v=eyk5WYVuzAY",
+     "titre": "Chloé la Fraise - Épisode 37 - Bar-le-Duc 🍓 #Shorts"
+    },
+    "tiktok": {
+     "etat": "publie",
+     "date": null
+    },
+    "instagram": {
+     "etat": "publie",
+     "date": null
+    },
+    "facebook": {
+     "etat": "non_suivi"
+    }
+   }
+  },
+  {
+   "serie": "chloe",
+   "series_nom": "Chloé la Fraise",
+   "titre": "Chloé la Fraise - Épisode 36 - Chaumont 🍓 #Shorts",
+   "duree_s": 69,
+   "episode": 36,
+   "type": "episode",
+   "reseaux": {
+    "youtube": {
+     "etat": "publie",
+     "date": "2026-10-26T17:00:58",
+     "vues": 3,
+     "duree_s": 69,
+     "url": "https://www.youtube.com/watch?v=iwI4EfwyNhk",
+     "titre": "Chloé la Fraise - Épisode 36 - Chaumont 🍓 #Shorts"
+    },
+    "tiktok": {
+     "etat": "publie",
+     "date": null
+    },
+    "instagram": {
+     "etat": "publie",
+     "date": null
+    },
+    "facebook": {
+     "etat": "non_suivi"
+    }
+   }
+  },
+  {
+   "serie": "chloe",
+   "series_nom": "Chloé la Fraise",
+   "titre": "Chloé la Fraise - Épisode 35 - Auxerre 🍓 #Shorts",
+   "duree_s": 79,
+   "episode": 35,
+   "type": "episode",
+   "reseaux": {
+    "youtube": {
+     "etat": "publie",
+     "date": "2026-10-25T17:00:56",
+     "vues": 0,
+     "duree_s": 79,
+     "url": "https://www.youtube.com/watch?v=GI4mTC6AzH8",
+     "titre": "Chloé la Fraise - Épisode 35 - Auxerre 🍓 #Shorts"
+    },
+    "tiktok": {
+     "etat": "publie",
+     "date": null
+    },
+    "instagram": {
+     "etat": "publie",
+     "date": null
+    },
+    "facebook": {
+     "etat": "non_suivi"
+    }
+   }
+  },
+  {
+   "serie": "chloe",
+   "series_nom": "Chloé la Fraise",
+   "titre": "Chloé la Fraise - Épisode 34 - Reims 🍓 #Shorts",
+   "duree_s": 66,
+   "episode": 34,
+   "type": "episode",
+   "reseaux": {
+    "youtube": {
+     "etat": "publie",
+     "date": "2026-10-24T16:00:35",
+     "vues": 3,
+     "duree_s": 66,
+     "url": "https://www.youtube.com/watch?v=7p8UTjDRo4o",
+     "titre": "Chloé la Fraise - Épisode 34 - Reims 🍓 #Shorts"
+    },
+    "tiktok": {
+     "etat": "publie",
+     "date": null
+    },
+    "instagram": {
+     "etat": "publie",
+     "date": null
+    },
+    "facebook": {
+     "etat": "non_suivi"
+    }
+   }
+  },
+  {
+   "serie": "chloe",
+   "series_nom": "Chloé la Fraise",
+   "titre": "Chloé la Fraise - Épisode 33 - Cergy 🍓 #Shorts",
+   "duree_s": 63,
+   "episode": 33,
+   "type": "episode",
+   "reseaux": {
+    "youtube": {
+     "etat": "publie",
+     "date": "2026-10-23T16:00:56",
+     "vues": 2,
+     "duree_s": 63,
+     "url": "https://www.youtube.com/watch?v=bJ4Zs2A9gxE",
+     "titre": "Chloé la Fraise - Épisode 33 - Cergy 🍓 #Shorts"
+    },
+    "tiktok": {
+     "etat": "publie",
+     "date": null
+    },
+    "instagram": {
+     "etat": "publie",
+     "date": null
+    },
+    "facebook": {
+     "etat": "non_suivi"
+    }
+   }
+  },
+  {
+   "serie": "chloe",
+   "series_nom": "Chloé la Fraise",
+   "titre": "Chloé la Fraise - Épisode 32 - Créteil 🍓 #Shorts",
+   "duree_s": 65,
+   "episode": 32,
+   "type": "episode",
+   "reseaux": {
+    "youtube": {
+     "etat": "publie",
+     "date": "2026-10-22T16:00:45",
+     "vues": 3,
+     "duree_s": 65,
+     "url": "https://www.youtube.com/watch?v=GXV-ZJCFBDo",
+     "titre": "Chloé la Fraise - Épisode 32 - Créteil 🍓 #Shorts"
+    },
+    "tiktok": {
+     "etat": "publie",
+     "date": null
+    },
+    "instagram": {
+     "etat": "publie",
+     "date": null
+    },
+    "facebook": {
+     "etat": "non_suivi"
+    }
+   }
+  },
+  {
+   "serie": "chloe",
+   "series_nom": "Chloé la Fraise",
+   "titre": "Chloé la Fraise - Épisode 31 - Bobigny 🍓 #Shorts",
+   "duree_s": 64,
+   "episode": 31,
+   "type": "episode",
+   "reseaux": {
+    "youtube": {
+     "etat": "publie",
+     "date": "2026-10-21T16:00:37",
+     "vues": 9,
+     "duree_s": 64,
+     "url": "https://www.youtube.com/watch?v=qqComeshAjQ",
+     "titre": "Chloé la Fraise - Épisode 31 - Bobigny 🍓 #Shorts"
+    },
+    "tiktok": {
+     "etat": "publie",
+     "date": null
+    },
+    "instagram": {
+     "etat": "publie",
+     "date": null
+    },
+    "facebook": {
+     "etat": "non_suivi"
+    }
+   }
+  },
+  {
+   "serie": "chloe",
+   "series_nom": "Chloé la Fraise",
+   "titre": "Chloé la Fraise - Épisode 30 - Nanterre 🍓 #Shorts",
+   "duree_s": 63,
+   "episode": 30,
+   "type": "episode",
+   "reseaux": {
+    "youtube": {
+     "etat": "publie",
+     "date": "2026-10-20T16:00:42",
+     "vues": 11,
+     "duree_s": 63,
+     "url": "https://www.youtube.com/watch?v=FYWijWLX2sw",
+     "titre": "Chloé la Fraise - Épisode 30 - Nanterre 🍓 #Shorts"
+    },
+    "tiktok": {
+     "etat": "publie",
+     "date": null
+    },
+    "instagram": {
+     "etat": "publie",
+     "date": null
+    },
+    "facebook": {
+     "etat": "non_suivi"
+    }
+   }
+  },
+  {
+   "serie": "chloe",
+   "series_nom": "Chloé la Fraise",
+   "titre": "Chloé la Fraise - Épisode 29 - Évry 🍓 #Shorts",
+   "duree_s": 62,
+   "episode": 29,
+   "type": "episode",
+   "reseaux": {
+    "youtube": {
+     "etat": "publie",
+     "date": "2026-10-19T16:00:39",
+     "vues": 20,
+     "duree_s": 62,
+     "url": "https://www.youtube.com/watch?v=0JpFTnaLf_I",
+     "titre": "Chloé la Fraise - Épisode 29 - Évry 🍓 #Shorts"
+    },
+    "tiktok": {
+     "etat": "publie",
+     "date": null
+    },
+    "instagram": {
+     "etat": "publie",
+     "date": null
+    },
+    "facebook": {
+     "etat": "non_suivi"
+    }
+   }
+  },
+  {
+   "serie": "chloe",
+   "series_nom": "Chloé la Fraise",
+   "titre": "Chloé la Fraise - Épisode 28 - Versailles 🍓 #Shorts",
+   "duree_s": 62,
+   "episode": 28,
+   "type": "episode",
+   "reseaux": {
+    "youtube": {
+     "etat": "publie",
+     "date": "2026-10-18T16:01:03",
+     "vues": 4,
+     "duree_s": 62,
+     "url": "https://www.youtube.com/watch?v=E651PHVr0m8",
+     "titre": "Chloé la Fraise - Épisode 28 - Versailles 🍓 #Shorts"
+    },
+    "tiktok": {
+     "etat": "publie",
+     "date": null
+    },
+    "instagram": {
+     "etat": "publie",
+     "date": null
+    },
+    "facebook": {
+     "etat": "non_suivi"
+    }
+   }
+  },
+  {
+   "serie": "chloe",
+   "series_nom": "Chloé la Fraise",
+   "titre": "Chloé la Fraise - Épisode 27 - Paris 🍓 #Shorts",
+   "duree_s": 62,
+   "episode": 27,
+   "type": "episode",
+   "reseaux": {
+    "youtube": {
+     "etat": "publie",
+     "date": "2026-10-17T16:00:57",
+     "vues": 12,
+     "duree_s": 62,
+     "url": "https://www.youtube.com/watch?v=NXkVm3ejScA",
+     "titre": "Chloé la Fraise - Épisode 27 - Paris 🍓 #Shorts"
+    },
+    "tiktok": {
+     "etat": "publie",
+     "date": null
+    },
+    "instagram": {
+     "etat": "publie",
+     "date": null
+    },
+    "facebook": {
+     "etat": "non_suivi"
+    }
+   }
+  },
+  {
+   "serie": "chloe",
+   "series_nom": "Chloé la Fraise",
+   "titre": "Chloé la Fraise - Épisode 26 - Melun 🍓 #Shorts",
+   "duree_s": 62,
+   "episode": 26,
+   "type": "episode",
+   "reseaux": {
+    "youtube": {
+     "etat": "publie",
+     "date": "2026-10-16T16:00:47",
+     "vues": 8,
+     "duree_s": 62,
+     "url": "https://www.youtube.com/watch?v=gzXeJZs0UW0",
+     "titre": "Chloé la Fraise - Épisode 26 - Melun 🍓 #Shorts"
+    },
+    "tiktok": {
+     "etat": "publie",
+     "date": null
+    },
+    "instagram": {
+     "etat": "publie",
+     "date": null
+    },
+    "facebook": {
+     "etat": "non_suivi"
+    }
+   }
+  },
+  {
+   "serie": "chloe",
+   "series_nom": "Chloé la Fraise",
+   "titre": "Chloé la Fraise - Épisode 25 - Sens 🍓 #Shorts",
+   "duree_s": 67,
+   "episode": 25,
+   "type": "episode",
+   "reseaux": {
+    "youtube": {
+     "etat": "publie",
+     "date": "2026-10-11T16:01:14",
+     "vues": 7,
+     "duree_s": 67,
+     "url": "https://www.youtube.com/watch?v=f5JPtkmW7eE",
+     "titre": "Chloé la Fraise - Épisode 25 - Sens 🍓 #Shorts"
+    },
+    "tiktok": {
+     "etat": "publie",
+     "date": null
+    },
+    "instagram": {
+     "etat": "publie",
+     "date": null
+    },
+    "facebook": {
+     "etat": "non_suivi"
+    }
+   }
+  },
+  {
+   "serie": "chloe",
+   "series_nom": "Chloé la Fraise",
+   "titre": "Chloé la Fraise - Épisode 24 - Troyes 🍓 #Shorts",
+   "duree_s": 66,
+   "episode": 24,
+   "type": "episode",
+   "reseaux": {
+    "youtube": {
+     "etat": "publie",
+     "date": "2026-10-10T16:01:22",
+     "vues": 13,
+     "duree_s": 66,
+     "url": "https://www.youtube.com/watch?v=J9Dw2NRoJxI",
+     "titre": "Chloé la Fraise - Épisode 24 - Troyes 🍓 #Shorts"
+    },
+    "tiktok": {
+     "etat": "publie",
+     "date": null
+    },
+    "instagram": {
+     "etat": "publie",
+     "date": null
+    },
+    "facebook": {
+     "etat": "non_suivi"
+    }
+   }
+  },
+  {
+   "serie": "chloe",
+   "series_nom": "Chloé la Fraise",
+   "titre": "Chloé la Fraise - Épisode 23 - Châlons 🍓 #Shorts",
+   "duree_s": 68,
+   "episode": 23,
+   "type": "episode",
+   "reseaux": {
+    "youtube": {
+     "etat": "publie",
+     "date": "2026-10-09T16:00:52",
+     "vues": 3,
+     "duree_s": 68,
+     "url": "https://www.youtube.com/watch?v=4WwljmaTECc",
+     "titre": "Chloé la Fraise - Épisode 23 - Châlons 🍓 #Shorts"
+    },
+    "tiktok": {
+     "etat": "publie",
+     "date": null
+    },
+    "instagram": {
+     "etat": "publie",
+     "date": null
+    },
+    "facebook": {
+     "etat": "non_suivi"
+    }
+   }
+  },
+  {
+   "serie": "chloe",
+   "series_nom": "Chloé la Fraise",
+   "titre": "Chloé la Fraise - Épisode 22 - Lille 🍓 #Shorts",
+   "duree_s": 62,
+   "episode": 22,
+   "type": "episode",
+   "reseaux": {
+    "youtube": {
+     "etat": "publie",
+     "date": "2026-10-08T16:00:43",
+     "vues": 3,
+     "duree_s": 62,
+     "url": "https://www.youtube.com/watch?v=a4JZ8tYgOps",
+     "titre": "Chloé la Fraise - Épisode 22 - Lille 🍓 #Shorts"
+    },
+    "tiktok": {
+     "etat": "publie",
+     "date": null
+    },
+    "instagram": {
+     "etat": "publie",
+     "date": null
+    },
+    "facebook": {
+     "etat": "non_suivi"
+    }
+   }
+  },
+  {
+   "serie": "chloe",
+   "series_nom": "Chloé la Fraise",
+   "titre": "Chloé la Fraise - Épisode 21 - Amiens 🍓 #Shorts",
+   "duree_s": 70,
+   "episode": 21,
+   "type": "episode",
+   "reseaux": {
+    "youtube": {
+     "etat": "publie",
+     "date": "2026-10-07T16:01:05",
+     "vues": 4,
+     "duree_s": 70,
+     "url": "https://www.youtube.com/watch?v=dpRJPdwBPy0",
+     "titre": "Chloé la Fraise - Épisode 21 - Amiens 🍓 #Shorts"
+    },
+    "tiktok": {
+     "etat": "publie",
+     "date": null
+    },
+    "instagram": {
+     "etat": "publie",
+     "date": null
+    },
+    "facebook": {
+     "etat": "non_suivi"
+    }
+   }
+  },
+  {
+   "serie": "chloe",
+   "series_nom": "Chloé la Fraise",
+   "titre": "Chloé la Fraise - Épisode 20 - Rouen 🍓 #Shorts",
+   "duree_s": 62,
+   "episode": 20,
+   "type": "episode",
+   "reseaux": {
+    "youtube": {
+     "etat": "publie",
+     "date": "2026-10-06T16:00:50",
+     "vues": 4,
+     "duree_s": 62,
+     "url": "https://www.youtube.com/watch?v=1H2B_MnFAtM",
+     "titre": "Chloé la Fraise - Épisode 20 - Rouen 🍓 #Shorts"
+    },
+    "tiktok": {
+     "etat": "publie",
+     "date": null
+    },
+    "instagram": {
+     "etat": "publie",
+     "date": null
+    },
+    "facebook": {
+     "etat": "non_suivi"
+    }
+   }
+  },
+  {
+   "serie": "chloe",
+   "series_nom": "Chloé la Fraise",
+   "titre": "Chloé la Fraise - Épisode 19 - Caen 🍓 #Shorts",
+   "duree_s": 64,
+   "episode": 19,
+   "type": "episode",
+   "reseaux": {
+    "youtube": {
+     "etat": "publie",
+     "date": "2026-10-05T16:00:53",
+     "vues": 2,
+     "duree_s": 64,
+     "url": "https://www.youtube.com/watch?v=RekNH2tA3H0",
+     "titre": "Chloé la Fraise - Épisode 19 - Caen 🍓 #Shorts"
+    },
+    "tiktok": {
+     "etat": "publie",
+     "date": null
+    },
+    "instagram": {
+     "etat": "publie",
+     "date": null
+    },
+    "facebook": {
+     "etat": "non_suivi"
+    }
+   }
+  },
+  {
+   "serie": "chloe",
+   "series_nom": "Chloé la Fraise",
+   "titre": "Chloé la Fraise - Épisode 18 - Rennes 🍓 #Shorts",
+   "duree_s": 67,
+   "episode": 18,
+   "type": "episode",
+   "reseaux": {
+    "youtube": {
+     "etat": "publie",
+     "date": "2026-10-03T16:00:38",
+     "vues": 2,
+     "duree_s": 67,
+     "url": "https://www.youtube.com/watch?v=UOEtTvgv9PQ",
+     "titre": "Chloé la Fraise - Épisode 18 - Rennes 🍓 #Shorts"
+    },
+    "tiktok": {
+     "etat": "publie",
+     "date": null
+    },
+    "instagram": {
+     "etat": "publie",
+     "date": null
+    },
+    "facebook": {
+     "etat": "non_suivi"
+    }
+   }
+  },
+  {
+   "serie": "chloe",
+   "series_nom": "Chloé la Fraise",
+   "titre": "Chloé la Fraise - Épisode 17 - Nantes 🍓 #Shorts",
+   "duree_s": 68,
+   "episode": 17,
+   "type": "episode",
+   "reseaux": {
+    "youtube": {
+     "etat": "publie",
+     "date": "2026-10-02T16:00:40",
+     "vues": 13,
+     "duree_s": 68,
+     "url": "https://www.youtube.com/watch?v=G4k_YvGBfQo",
+     "titre": "Chloé la Fraise - Épisode 17 - Nantes 🍓 #Shorts"
+    },
+    "tiktok": {
+     "etat": "publie",
+     "date": null
+    },
+    "instagram": {
+     "etat": "publie",
+     "date": null
+    },
+    "facebook": {
+     "etat": "non_suivi"
+    }
+   }
+  },
+  {
+   "serie": "chloe",
+   "series_nom": "Chloé la Fraise",
+   "titre": "Chloé la Fraise - Épisode 16 - Angers 🍓 #Shorts",
+   "duree_s": 61,
+   "episode": 16,
+   "type": "episode",
+   "reseaux": {
+    "youtube": {
+     "etat": "publie",
+     "date": "2026-10-01T16:01:16",
+     "vues": 2,
+     "duree_s": 61,
+     "url": "https://www.youtube.com/watch?v=b8A2_aL1nqY",
+     "titre": "Chloé la Fraise - Épisode 16 - Angers 🍓 #Shorts"
+    },
+    "tiktok": {
+     "etat": "publie",
+     "date": null
+    },
+    "instagram": {
+     "etat": "publie",
+     "date": null
+    },
+    "facebook": {
+     "etat": "non_suivi"
+    }
+   }
+  },
+  {
+   "serie": "chloe",
+   "series_nom": "Chloé la Fraise",
+   "titre": "Chloé la Fraise - Épisode 15 - Tours 🍓 #Shorts",
+   "duree_s": 62,
+   "episode": 15,
+   "type": "episode",
+   "reseaux": {
+    "youtube": {
+     "etat": "publie",
+     "date": "2026-09-30T16:01:42",
+     "vues": 14,
+     "duree_s": 62,
+     "url": "https://www.youtube.com/watch?v=TntojFMcowM",
+     "titre": "Chloé la Fraise - Épisode 15 - Tours 🍓 #Shorts"
+    },
+    "tiktok": {
+     "etat": "publie",
+     "date": null
+    },
+    "instagram": {
+     "etat": "publie",
+     "date": null
+    },
+    "facebook": {
+     "etat": "non_suivi"
+    }
+   }
+  },
+  {
+   "serie": "chloe",
+   "series_nom": "Chloé la Fraise",
+   "titre": "Chloé la Fraise - Épisode 14 - Orléans 🍓 #Shorts",
+   "duree_s": 62,
+   "episode": 14,
+   "type": "episode",
+   "reseaux": {
+    "youtube": {
+     "etat": "publie",
+     "date": "2026-09-29T16:01:28",
+     "vues": 3,
+     "duree_s": 62,
+     "url": "https://www.youtube.com/watch?v=jKusDm4Kvy8",
+     "titre": "Chloé la Fraise - Épisode 14 - Orléans 🍓 #Shorts"
+    },
+    "tiktok": {
+     "etat": "publie",
+     "date": null
+    },
+    "instagram": {
+     "etat": "publie",
+     "date": null
+    },
+    "facebook": {
+     "etat": "non_suivi"
+    }
+   }
+  },
+  {
+   "serie": "chloe",
+   "series_nom": "Chloé la Fraise",
+   "titre": "Chloé la Fraise — bienvenue dans la chaîne",
+   "duree_s": 70,
+   "episode": null,
+   "type": "compilation",
+   "reseaux": {
+    "youtube": {
+     "etat": "publie",
+     "date": "2026-09-29T10:25:15",
+     "vues": 287,
+     "duree_s": 70,
+     "url": "https://www.youtube.com/watch?v=DBOZRs3me5E",
+     "titre": "Chloé la Fraise — bienvenue dans la chaîne"
+    },
+    "tiktok": {
+     "etat": "non_suivi"
+    },
+    "instagram": {
+     "etat": "non_suivi"
+    },
+    "facebook": {
+     "etat": "non_suivi"
+    }
+   }
+  },
+  {
+   "serie": "chloe",
+   "series_nom": "Chloé la Fraise",
+   "titre": "Chloé la Fraise - Épisode 13 - Bourges 🍓 #Shorts",
+   "duree_s": 73,
+   "episode": 13,
+   "type": "episode",
+   "reseaux": {
+    "youtube": {
+     "etat": "publie",
+     "date": "2026-09-28T16:00:32",
+     "vues": 14,
+     "duree_s": 73,
+     "url": "https://www.youtube.com/watch?v=f4ShJA1zSyg",
+     "titre": "Chloé la Fraise - Épisode 13 - Bourges 🍓 #Shorts"
+    },
+    "tiktok": {
+     "etat": "publie",
+     "date": null
+    },
+    "instagram": {
+     "etat": "publie",
+     "date": null
+    },
+    "facebook": {
+     "etat": "non_suivi"
+    }
+   }
+  },
+  {
+   "serie": "chloe",
+   "series_nom": "Chloé la Fraise",
+   "titre": "Chloé la Fraise - Épisode 12 - Clermont-Ferrand 🍓 #Shorts",
+   "duree_s": 61,
+   "episode": 12,
+   "type": "episode",
+   "reseaux": {
+    "youtube": {
+     "etat": "publie",
+     "date": "2026-09-27T16:00:25",
+     "vues": 10,
+     "duree_s": 61,
+     "url": "https://www.youtube.com/watch?v=8JKm6AdvpuM",
+     "titre": "Chloé la Fraise - Épisode 12 - Clermont-Ferrand 🍓 #Shorts"
+    },
+    "tiktok": {
+     "etat": "publie",
+     "date": null
+    },
+    "instagram": {
+     "etat": "publie",
+     "date": null
+    },
+    "facebook": {
+     "etat": "non_suivi"
+    }
+   }
+  },
+  {
+   "serie": "chloe",
+   "series_nom": "Chloé la Fraise",
+   "titre": "Chloé la Fraise - Épisode 11 - Limoges 🍓 #Shorts",
+   "duree_s": 61,
+   "episode": 11,
+   "type": "episode",
+   "reseaux": {
+    "youtube": {
+     "etat": "publie",
+     "date": "2026-09-24T16:01:02",
+     "vues": 3,
+     "duree_s": 61,
+     "url": "https://www.youtube.com/watch?v=uy-rIUFzzd0",
+     "titre": "Chloé la Fraise - Épisode 11 - Limoges 🍓 #Shorts"
+    },
+    "tiktok": {
+     "etat": "publie",
+     "date": null
+    },
+    "instagram": {
+     "etat": "publie",
+     "date": null
+    },
+    "facebook": {
+     "etat": "non_suivi"
+    }
+   }
+  },
+  {
+   "serie": "chloe",
+   "series_nom": "Chloé la Fraise",
+   "titre": "Chloé la Fraise — 10 villes, 10 fruits | La compilation (Nancy, Dijon, Lyon, Grenoble, Valence, Avig",
+   "duree_s": 649,
+   "episode": null,
+   "type": "compilation",
+   "reseaux": {
+    "youtube": {
+     "etat": "publie",
+     "date": "2026-09-24T15:35:58",
+     "vues": 3,
+     "duree_s": 649,
+     "url": "https://www.youtube.com/watch?v=RvYTStxim50",
+     "titre": "Chloé la Fraise — 10 villes, 10 fruits | La compilation (Nancy, Dijon, Lyon, Grenoble, Valence, Avig"
+    },
+    "tiktok": {
+     "etat": "non_suivi"
+    },
+    "instagram": {
+     "etat": "non_suivi"
+    },
+    "facebook": {
+     "etat": "non_suivi"
+    }
+   }
+  },
+  {
+   "serie": "chloe",
+   "series_nom": "Chloé la Fraise",
+   "titre": "Chloé la Fraise - Épisode 10 - Bordeaux 🍓 #Shorts",
+   "duree_s": 61,
+   "episode": 10,
+   "type": "episode",
+   "reseaux": {
+    "youtube": {
+     "etat": "publie",
+     "date": "2026-09-23T16:01:00",
+     "vues": 7,
+     "duree_s": 61,
+     "url": "https://www.youtube.com/watch?v=HvIAYrQF5hU",
+     "titre": "Chloé la Fraise - Épisode 10 - Bordeaux 🍓 #Shorts"
+    },
+    "tiktok": {
+     "etat": "publie",
+     "date": null
+    },
+    "instagram": {
+     "etat": "publie",
+     "date": null
+    },
+    "facebook": {
+     "etat": "non_suivi"
+    }
+   }
+  },
+  {
+   "serie": "chloe",
+   "series_nom": "Chloé la Fraise",
+   "titre": "Chloé la Fraise - Épisode 09 - Toulouse 🍓 #Shorts",
+   "duree_s": 72,
+   "episode": 9,
+   "type": "episode",
+   "reseaux": {
+    "youtube": {
+     "etat": "publie",
+     "date": "2026-09-22T16:00:55",
+     "vues": 10,
+     "duree_s": 72,
+     "url": "https://www.youtube.com/watch?v=_BeGgnhdrVc",
+     "titre": "Chloé la Fraise - Épisode 09 - Toulouse 🍓 #Shorts"
+    },
+    "tiktok": {
+     "etat": "publie",
+     "date": null
+    },
+    "instagram": {
+     "etat": "publie",
+     "date": null
+    },
+    "facebook": {
+     "etat": "non_suivi"
+    }
+   }
+  },
+  {
+   "serie": "chloe",
+   "series_nom": "Chloé la Fraise",
+   "titre": "Chloé la Fraise — 10 villes, 10 fruits | La compilation (Nancy, Dijon, Lyon, Grenoble, Valence, Avig",
+   "duree_s": 649,
+   "episode": null,
+   "type": "compilation",
+   "reseaux": {
+    "youtube": {
+     "etat": "publie",
+     "date": "2026-09-21T17:30:19",
+     "vues": 4,
+     "duree_s": 649,
+     "url": "https://www.youtube.com/watch?v=QA1Yw-VIMkA",
+     "titre": "Chloé la Fraise — 10 villes, 10 fruits | La compilation (Nancy, Dijon, Lyon, Grenoble, Valence, Avig"
+    },
+    "tiktok": {
+     "etat": "non_suivi"
+    },
+    "instagram": {
+     "etat": "non_suivi"
+    },
+    "facebook": {
+     "etat": "non_suivi"
+    }
+   }
+  },
+  {
+   "serie": "chloe",
+   "series_nom": "Chloé la Fraise",
+   "titre": "Chloé la Fraise - Épisode 08 - Montpellier 🍓 #Shorts",
+   "duree_s": 65,
+   "episode": 8,
+   "type": "episode",
+   "reseaux": {
+    "youtube": {
+     "etat": "publie",
+     "date": "2026-09-21T16:01:16",
+     "vues": 17,
+     "duree_s": 65,
+     "url": "https://www.youtube.com/watch?v=oTrh6qw-73I",
+     "titre": "Chloé la Fraise - Épisode 08 - Montpellier 🍓 #Shorts"
+    },
+    "tiktok": {
+     "etat": "publie",
+     "date": null
+    },
+    "instagram": {
+     "etat": "publie",
+     "date": null
+    },
+    "facebook": {
+     "etat": "non_suivi"
+    }
+   }
+  },
+  {
+   "serie": "chloe",
+   "series_nom": "Chloé la Fraise",
+   "titre": "Chloé la Fraise - Épisode 07 - Nîmes 🍓 #Shorts",
+   "duree_s": 65,
+   "episode": 7,
+   "type": "episode",
+   "reseaux": {
+    "youtube": {
+     "etat": "publie",
+     "date": "2026-09-20T16:00:42",
+     "vues": 12,
+     "duree_s": 65,
+     "url": "https://www.youtube.com/watch?v=vouz7JLn3ik",
+     "titre": "Chloé la Fraise - Épisode 07 - Nîmes 🍓 #Shorts"
+    },
+    "tiktok": {
+     "etat": "publie",
+     "date": null
+    },
+    "instagram": {
+     "etat": "publie",
+     "date": null
+    },
+    "facebook": {
+     "etat": "non_suivi"
+    }
+   }
+  },
+  {
+   "serie": "chloe",
+   "series_nom": "Chloé la Fraise",
+   "titre": "Chloé la Fraise - Épisode 06 - Avignon 🍓 #Shorts",
+   "duree_s": 65,
+   "episode": 6,
+   "type": "episode",
+   "reseaux": {
+    "youtube": {
+     "etat": "publie",
+     "date": "2026-09-19T16:00:45",
+     "vues": 24,
+     "duree_s": 65,
+     "url": "https://www.youtube.com/watch?v=v2c7woCMr74",
+     "titre": "Chloé la Fraise - Épisode 06 - Avignon 🍓 #Shorts"
+    },
+    "tiktok": {
+     "etat": "publie",
+     "date": null
+    },
+    "instagram": {
+     "etat": "publie",
+     "date": null
+    },
+    "facebook": {
+     "etat": "non_suivi"
+    }
+   }
+  },
+  {
+   "serie": "chloe",
+   "series_nom": "Chloé la Fraise",
+   "titre": "Chloé la Fraise - Épisode 05 - Valence 🍓 #Shorts",
+   "duree_s": 67,
+   "episode": 5,
+   "type": "episode",
+   "reseaux": {
+    "youtube": {
+     "etat": "publie",
+     "date": "2026-09-18T16:00:31",
+     "vues": 10,
+     "duree_s": 67,
+     "url": "https://www.youtube.com/watch?v=jpwg-plb48Y",
+     "titre": "Chloé la Fraise - Épisode 05 - Valence 🍓 #Shorts"
+    },
+    "tiktok": {
+     "etat": "publie",
+     "date": null
+    },
+    "instagram": {
+     "etat": "publie",
+     "date": null
+    },
+    "facebook": {
+     "etat": "non_suivi"
+    }
+   }
+  },
+  {
+   "serie": "chloe",
+   "series_nom": "Chloé la Fraise",
+   "titre": "Chloé la Fraise - Épisode 04 - Grenoble 🍓 #Shorts",
+   "duree_s": 62,
+   "episode": 4,
+   "type": "episode",
+   "reseaux": {
+    "youtube": {
+     "etat": "publie",
+     "date": "2026-09-17T16:00:40",
+     "vues": 196,
+     "duree_s": 62,
+     "url": "https://www.youtube.com/watch?v=Pi6u76QcFxI",
+     "titre": "Chloé la Fraise - Épisode 04 - Grenoble 🍓 #Shorts"
+    },
+    "tiktok": {
+     "etat": "publie",
+     "date": null
+    },
+    "instagram": {
+     "etat": "publie",
+     "date": null
+    },
+    "facebook": {
+     "etat": "non_suivi"
+    }
+   }
+  },
+  {
+   "serie": "chloe",
+   "series_nom": "Chloé la Fraise",
+   "titre": "Chloé la Fraise - Épisode 03 - Lyon 🍓 #Shorts",
+   "duree_s": 64,
+   "episode": 3,
+   "type": "episode",
+   "reseaux": {
+    "youtube": {
+     "etat": "publie",
+     "date": "2026-09-16T16:00:46",
+     "vues": 3,
+     "duree_s": 64,
+     "url": "https://www.youtube.com/watch?v=ncJM6AzCDrc",
+     "titre": "Chloé la Fraise - Épisode 03 - Lyon 🍓 #Shorts"
+    },
+    "tiktok": {
+     "etat": "publie",
+     "date": null
+    },
+    "instagram": {
+     "etat": "publie",
+     "date": null
+    },
+    "facebook": {
+     "etat": "non_suivi"
+    }
+   }
+  },
+  {
+   "serie": "chloe",
+   "series_nom": "Chloé la Fraise",
+   "titre": "Chloé la Fraise - Épisode 02 - Dijon 🍓 #Shorts",
+   "duree_s": 61,
+   "episode": 2,
+   "type": "episode",
+   "reseaux": {
+    "youtube": {
+     "etat": "publie",
+     "date": "2026-09-15T16:01:06",
+     "vues": 10,
+     "duree_s": 61,
+     "url": "https://www.youtube.com/watch?v=bOgRuIxG2j4",
+     "titre": "Chloé la Fraise - Épisode 02 - Dijon 🍓 #Shorts"
+    },
+    "tiktok": {
+     "etat": "publie",
+     "date": null
+    },
+    "instagram": {
+     "etat": "publie",
+     "date": null
+    },
+    "facebook": {
+     "etat": "non_suivi"
+    }
+   }
+  },
+  {
+   "serie": "chloe",
+   "series_nom": "Chloé la Fraise",
+   "titre": "Chloé la Fraise - Épisode 01 - Nancy 🍓 #Shorts",
+   "duree_s": 61,
+   "episode": 1,
+   "type": "episode",
+   "reseaux": {
+    "youtube": {
+     "etat": "publie",
+     "date": "2026-09-14T16:01:17",
+     "vues": 16,
+     "duree_s": 61,
+     "url": "https://www.youtube.com/watch?v=gafPMTF0d9w",
+     "titre": "Chloé la Fraise - Épisode 01 - Nancy 🍓 #Shorts"
+    },
+    "tiktok": {
+     "etat": "publie",
+     "date": null
+    },
+    "instagram": {
+     "etat": "publie",
+     "date": null
+    },
+    "facebook": {
+     "etat": "non_suivi"
+    }
+   }
+  },
+  {
+   "serie": "chloe",
+   "series_nom": "Chloé la Fraise",
+   "titre": "Chloé la Fraise - Épisode 69 - Quimper",
+   "duree_s": null,
+   "episode": 69,
+   "type": "episode (absent de YouTube)",
+   "reseaux": {
+    "youtube": {
+     "etat": "a_faire"
+    },
+    "tiktok": {
+     "etat": "publie",
+     "date": null
+    },
+    "instagram": {
+     "etat": "a_faire"
+    },
+    "facebook": {
+     "etat": "non_suivi"
+    }
+   }
+  },
+  {
+   "serie": "chloe",
+   "series_nom": "Chloé la Fraise",
+   "titre": "Chloé la Fraise - Épisode 70 - La Rochelle",
+   "duree_s": null,
+   "episode": 70,
+   "type": "episode (absent de YouTube)",
+   "reseaux": {
+    "youtube": {
+     "etat": "a_faire"
+    },
+    "tiktok": {
+     "etat": "publie",
+     "date": null
+    },
+    "instagram": {
+     "etat": "a_faire"
+    },
+    "facebook": {
+     "etat": "non_suivi"
+    }
+   }
+  },
+  {
+   "serie": "chloe",
+   "series_nom": "Chloé la Fraise",
+   "titre": "Chloé la Fraise - Épisode 71 - Vannes",
+   "duree_s": null,
+   "episode": 71,
+   "type": "episode (absent de YouTube)",
+   "reseaux": {
+    "youtube": {
+     "etat": "a_faire"
+    },
+    "tiktok": {
+     "etat": "publie",
+     "date": null
+    },
+    "instagram": {
+     "etat": "a_faire"
+    },
+    "facebook": {
+     "etat": "non_suivi"
+    }
+   }
+  },
+  {
+   "serie": "chloe",
+   "series_nom": "Chloé la Fraise",
+   "titre": "Chloé la Fraise - Épisode 72 - Saint-Brieuc",
+   "duree_s": null,
+   "episode": 72,
+   "type": "episode (absent de YouTube)",
+   "reseaux": {
+    "youtube": {
+     "etat": "a_faire"
+    },
+    "tiktok": {
+     "etat": "publie",
+     "date": null
+    },
+    "instagram": {
+     "etat": "a_faire"
+    },
+    "facebook": {
+     "etat": "non_suivi"
+    }
+   }
+  },
+  {
+   "serie": "chloe",
+   "series_nom": "Chloé la Fraise",
+   "titre": "Chloé la Fraise - Épisode 73 - Le Mans",
+   "duree_s": null,
+   "episode": 73,
+   "type": "episode (absent de YouTube)",
+   "reseaux": {
+    "youtube": {
+     "etat": "a_faire"
+    },
+    "tiktok": {
+     "etat": "publie",
+     "date": null
+    },
+    "instagram": {
+     "etat": "a_faire"
+    },
+    "facebook": {
+     "etat": "non_suivi"
+    }
+   }
+  },
+  {
+   "serie": "chloe",
+   "series_nom": "Chloé la Fraise",
+   "titre": "Chloé la Fraise - Épisode 74 - Poitiers",
+   "duree_s": null,
+   "episode": 74,
+   "type": "episode (absent de YouTube)",
+   "reseaux": {
+    "youtube": {
+     "etat": "a_faire"
+    },
+    "tiktok": {
+     "etat": "publie",
+     "date": null
+    },
+    "instagram": {
+     "etat": "a_faire"
+    },
+    "facebook": {
+     "etat": "non_suivi"
+    }
+   }
+  },
+  {
+   "serie": "chloe",
+   "series_nom": "Chloé la Fraise",
+   "titre": "Chloé la Fraise - Épisode 75 - Niort",
+   "duree_s": null,
+   "episode": 75,
+   "type": "episode (absent de YouTube)",
+   "reseaux": {
+    "youtube": {
+     "etat": "a_faire"
+    },
+    "tiktok": {
+     "etat": "publie",
+     "date": null
+    },
+    "instagram": {
+     "etat": "a_faire"
+    },
+    "facebook": {
+     "etat": "non_suivi"
+    }
+   }
+  },
+  {
+   "serie": "chloe",
+   "series_nom": "Chloé la Fraise",
+   "titre": "Chloé la Fraise - Épisode 76 - La Roche-sur-Yon",
+   "duree_s": null,
+   "episode": 76,
+   "type": "episode (absent de YouTube)",
+   "reseaux": {
+    "youtube": {
+     "etat": "a_faire"
+    },
+    "tiktok": {
+     "etat": "publie",
+     "date": null
+    },
+    "instagram": {
+     "etat": "a_faire"
+    },
+    "facebook": {
+     "etat": "non_suivi"
+    }
+   }
+  },
+  {
+   "serie": "chloe",
+   "series_nom": "Chloé la Fraise",
+   "titre": "Chloé la Fraise - Épisode 77 - Saint-Lô",
+   "duree_s": null,
+   "episode": 77,
+   "type": "episode (absent de YouTube)",
+   "reseaux": {
+    "youtube": {
+     "etat": "a_faire"
+    },
+    "tiktok": {
+     "etat": "publie",
+     "date": null
+    },
+    "instagram": {
+     "etat": "a_faire"
+    },
+    "facebook": {
+     "etat": "non_suivi"
+    }
+   }
+  },
+  {
+   "serie": "chloe",
+   "series_nom": "Chloé la Fraise",
+   "titre": "Chloé la Fraise - Épisode 78 - Laval",
+   "duree_s": null,
+   "episode": 78,
+   "type": "episode (absent de YouTube)",
+   "reseaux": {
+    "youtube": {
+     "etat": "a_faire"
+    },
+    "tiktok": {
+     "etat": "publie",
+     "date": null
+    },
+    "instagram": {
+     "etat": "a_faire"
+    },
+    "facebook": {
+     "etat": "non_suivi"
+    }
+   }
+  },
+  {
+   "serie": "chloe",
+   "series_nom": "Chloé la Fraise",
+   "titre": "Chloé la Fraise - Épisode 79 - Arras",
+   "duree_s": null,
+   "episode": 79,
+   "type": "episode (absent de YouTube)",
+   "reseaux": {
+    "youtube": {
+     "etat": "a_faire"
+    },
+    "tiktok": {
+     "etat": "publie",
+     "date": null
+    },
+    "instagram": {
+     "etat": "a_faire"
+    },
+    "facebook": {
+     "etat": "non_suivi"
+    }
+   }
+  },
+  {
+   "serie": "chloe",
+   "series_nom": "Chloé la Fraise",
+   "titre": "Chloé la Fraise - Épisode 80 - Nevers",
+   "duree_s": null,
+   "episode": 80,
+   "type": "episode (absent de YouTube)",
+   "reseaux": {
+    "youtube": {
+     "etat": "a_faire"
+    },
+    "tiktok": {
+     "etat": "publie",
+     "date": null
+    },
+    "instagram": {
+     "etat": "a_faire"
+    },
+    "facebook": {
+     "etat": "non_suivi"
+    }
+   }
+  },
+  {
+   "serie": "chloe",
+   "series_nom": "Chloé la Fraise",
+   "titre": "Chloé la Fraise - Épisode 81 - Auch",
+   "duree_s": null,
+   "episode": 81,
+   "type": "episode (absent de YouTube)",
+   "reseaux": {
+    "youtube": {
+     "etat": "a_faire"
+    },
+    "tiktok": {
+     "etat": "publie",
+     "date": null
+    },
+    "instagram": {
+     "etat": "a_faire"
+    },
+    "facebook": {
+     "etat": "non_suivi"
+    }
+   }
+  },
+  {
+   "serie": "chloe",
+   "series_nom": "Chloé la Fraise",
+   "titre": "Chloé la Fraise - Épisode 82 - Bourg-en-Bresse",
+   "duree_s": null,
+   "episode": 82,
+   "type": "episode (absent de YouTube)",
+   "reseaux": {
+    "youtube": {
+     "etat": "a_faire"
+    },
+    "tiktok": {
+     "etat": "publie",
+     "date": null
+    },
+    "instagram": {
+     "etat": "a_faire"
+    },
+    "facebook": {
+     "etat": "non_suivi"
+    }
+   }
+  },
+  {
+   "serie": "chloe",
+   "series_nom": "Chloé la Fraise",
+   "titre": "Chloé la Fraise - Épisode 83 - Chambéry",
+   "duree_s": null,
+   "episode": 83,
+   "type": "episode (absent de YouTube)",
+   "reseaux": {
+    "youtube": {
+     "etat": "a_faire"
+    },
+    "tiktok": {
+     "etat": "publie",
+     "date": null
+    },
+    "instagram": {
+     "etat": "a_faire"
+    },
+    "facebook": {
+     "etat": "non_suivi"
+    }
+   }
+  },
+  {
+   "serie": "fruitville",
+   "series_nom": "FruitVille",
+   "titre": "FruitVille — Épisode 2 : Le Marche Suspendu (Saison 3)",
+   "duree_s": 64,
+   "episode": 2,
+   "saison": 1,
+   "type": "épisode",
+   "reseaux": {
+    "youtube": {
+     "etat": "publie",
+     "date": "2026-11-29T16:01:01",
+     "vues": 0,
+     "duree_s": 64,
+     "url": "https://www.youtube.com/watch?v=nZ5rOQNXJEA",
+     "titre": "FruitVille — Épisode 2 : Le Marche Suspendu (Saison 3)"
+    },
+    "tiktok": {
+     "etat": "publie",
+     "date": null
+    },
+    "instagram": {
+     "etat": "publie",
+     "date": null
+    },
+    "facebook": {
+     "etat": "non_suivi"
+    }
+   }
+  },
+  {
+   "serie": "fruitville",
+   "series_nom": "FruitVille",
+   "titre": "FruitVille — Épisode 1 : Le Pont des Deux Îles (Saison 3)",
+   "duree_s": 61,
+   "episode": 1,
+   "saison": 1,
+   "type": "épisode",
+   "reseaux": {
+    "youtube": {
+     "etat": "publie",
+     "date": "2026-11-28T20:20:49",
+     "vues": 0,
+     "duree_s": 61,
+     "url": "https://www.youtube.com/watch?v=1KpY2zuC1g4",
+     "titre": "FruitVille — Épisode 1 : Le Pont des Deux Îles (Saison 3)"
+    },
+    "tiktok": {
+     "etat": "publie",
+     "date": null
+    },
+    "instagram": {
+     "etat": "publie",
+     "date": null
+    },
+    "facebook": {
+     "etat": "non_suivi"
+    }
+   }
+  },
+  {
+   "serie": "fruitville",
+   "series_nom": "FruitVille",
+   "titre": "La Citrouille qui n'avait pas froid aux yeux 🎃 | FruitVille — Spécial Halloween",
+   "duree_s": 83,
+   "episode": null,
+   "saison": 1,
+   "type": "compilation",
+   "reseaux": {
+    "youtube": {
+     "etat": "publie",
+     "date": "2026-10-24T15:50:58",
+     "vues": 17,
+     "duree_s": 83,
+     "url": "https://www.youtube.com/watch?v=1IpdRS2C41k",
+     "titre": "La Citrouille qui n'avait pas froid aux yeux 🎃 | FruitVille — Spécial Halloween"
+    },
+    "tiktok": {
+     "etat": "non_suivi"
+    },
+    "instagram": {
+     "etat": "non_suivi"
+    },
+    "facebook": {
+     "etat": "non_suivi"
+    }
+   }
+  },
+  {
+   "serie": "fruitville",
+   "series_nom": "FruitVille",
+   "titre": "FruitVille — Saison 2 complète (les 6 épisodes)",
+   "duree_s": 467,
+   "episode": null,
+   "saison": 2,
+   "type": "compilation",
+   "reseaux": {
+    "youtube": {
+     "etat": "publie",
+     "date": "2026-09-25T15:00:22",
+     "vues": 2,
+     "duree_s": 467,
+     "url": "https://www.youtube.com/watch?v=x-15EKQIO7c",
+     "titre": "FruitVille — Saison 2 complète (les 6 épisodes)"
+    },
+    "tiktok": {
+     "etat": "non_suivi"
+    },
+    "instagram": {
+     "etat": "non_suivi"
+    },
+    "facebook": {
+     "etat": "non_suivi"
+    }
+   }
+  },
+  {
+   "serie": "fruitville",
+   "series_nom": "FruitVille",
+   "titre": "FruitVille — Épisode 6 : Quand l'Île s'Illumine ! (Saison 2)",
+   "duree_s": 92,
+   "episode": 6,
+   "saison": 2,
+   "type": "épisode",
+   "reseaux": {
+    "youtube": {
+     "etat": "publie",
+     "date": "2026-09-24T15:00:29",
+     "vues": 2,
+     "duree_s": 92,
+     "url": "https://www.youtube.com/watch?v=IICLbcszn20",
+     "titre": "FruitVille — Épisode 6 : Quand l'Île s'Illumine ! (Saison 2)"
+    },
+    "tiktok": {
+     "etat": "publie",
+     "date": null
+    },
+    "instagram": {
+     "etat": "publie",
+     "date": null
+    },
+    "facebook": {
+     "etat": "non_suivi"
+    }
+   }
+  },
+  {
+   "serie": "fruitville",
+   "series_nom": "FruitVille",
+   "titre": "FruitVille — Épisode 5 : La Peur des Autres (Saison 2)",
+   "duree_s": 79,
+   "episode": 5,
+   "saison": 2,
+   "type": "épisode",
+   "reseaux": {
+    "youtube": {
+     "etat": "publie",
+     "date": "2026-09-23T15:00:03",
+     "vues": 1,
+     "duree_s": 79,
+     "url": "https://www.youtube.com/watch?v=LAfkxoqGpbs",
+     "titre": "FruitVille — Épisode 5 : La Peur des Autres (Saison 2)"
+    },
+    "tiktok": {
+     "etat": "publie",
+     "date": null
+    },
+    "instagram": {
+     "etat": "publie",
+     "date": null
+    },
+    "facebook": {
+     "etat": "non_suivi"
+    }
+   }
+  },
+  {
+   "serie": "fruitville",
+   "series_nom": "FruitVille",
+   "titre": "FruitVille — Épisode 4 : Le Secret du Phare (Saison 2)",
+   "duree_s": 84,
+   "episode": 4,
+   "saison": 2,
+   "type": "épisode",
+   "reseaux": {
+    "youtube": {
+     "etat": "publie",
+     "date": "2026-09-22T15:00:10",
+     "vues": 1,
+     "duree_s": 84,
+     "url": "https://www.youtube.com/watch?v=eoYt1LFedwI",
+     "titre": "FruitVille — Épisode 4 : Le Secret du Phare (Saison 2)"
+    },
+    "tiktok": {
+     "etat": "publie",
+     "date": null
+    },
+    "instagram": {
+     "etat": "publie",
+     "date": null
+    },
+    "facebook": {
+     "etat": "non_suivi"
+    }
+   }
+  },
+  {
+   "serie": "fruitville",
+   "series_nom": "FruitVille",
+   "titre": "FruitVille — Épisode 3 : Le Dragon-Fruit (Saison 2)",
+   "duree_s": 70,
+   "episode": 3,
+   "saison": 2,
+   "type": "épisode",
+   "reseaux": {
+    "youtube": {
+     "etat": "publie",
+     "date": "2026-09-21T15:00:29",
+     "vues": 3,
+     "duree_s": 70,
+     "url": "https://www.youtube.com/watch?v=tzJel54zbiM",
+     "titre": "FruitVille — Épisode 3 : Le Dragon-Fruit (Saison 2)"
+    },
+    "tiktok": {
+     "etat": "publie",
+     "date": null
+    },
+    "instagram": {
+     "etat": "publie",
+     "date": null
+    },
+    "facebook": {
+     "etat": "non_suivi"
+    }
+   }
+  },
+  {
+   "serie": "fruitville",
+   "series_nom": "FruitVille",
+   "titre": "FruitVille — Épisode 2 : Cap sur l'Île aux Brumes (Saison 2)",
+   "duree_s": 69,
+   "episode": 2,
+   "saison": 2,
+   "type": "épisode",
+   "reseaux": {
+    "youtube": {
+     "etat": "publie",
+     "date": "2026-09-20T15:00:30",
+     "vues": 1,
+     "duree_s": 69,
+     "url": "https://www.youtube.com/watch?v=pfQl42c4eJ4",
+     "titre": "FruitVille — Épisode 2 : Cap sur l'Île aux Brumes (Saison 2)"
+    },
+    "tiktok": {
+     "etat": "publie",
+     "date": null
+    },
+    "instagram": {
+     "etat": "publie",
+     "date": null
+    },
+    "facebook": {
+     "etat": "non_suivi"
+    }
+   }
+  },
+  {
+   "serie": "fruitville",
+   "series_nom": "FruitVille",
+   "titre": "FruitVille — Épisode 1 : Le Dragon de la Bouteille (Saison 2)",
+   "duree_s": 76,
+   "episode": 1,
+   "saison": 2,
+   "type": "épisode",
+   "reseaux": {
+    "youtube": {
+     "etat": "publie",
+     "date": "2026-09-19T15:00:08",
+     "vues": 1,
+     "duree_s": 76,
+     "url": "https://www.youtube.com/watch?v=PJQouGenKhI",
+     "titre": "FruitVille — Épisode 1 : Le Dragon de la Bouteille (Saison 2)"
+    },
+    "tiktok": {
+     "etat": "publie",
+     "date": null
+    },
+    "instagram": {
+     "etat": "publie",
+     "date": null
+    },
+    "facebook": {
+     "etat": "non_suivi"
+    }
+   }
+  },
+  {
+   "serie": "fruitville",
+   "series_nom": "FruitVille",
+   "titre": "FruitVille — Épisode 6 : La Fête des Lumières (Saison 1)",
+   "duree_s": 93,
+   "episode": 6,
+   "saison": 1,
+   "type": "épisode",
+   "reseaux": {
+    "youtube": {
+     "etat": "publie",
+     "date": "2026-09-18T15:00:03",
+     "vues": 2,
+     "duree_s": 93,
+     "url": "https://www.youtube.com/watch?v=6eMPtuV1uHo",
+     "titre": "FruitVille — Épisode 6 : La Fête des Lumières (Saison 1)"
+    },
+    "tiktok": {
+     "etat": "publie",
+     "date": null
+    },
+    "instagram": {
+     "etat": "publie",
+     "date": null
+    },
+    "facebook": {
+     "etat": "non_suivi"
+    }
+   }
+  },
+  {
+   "serie": "fruitville",
+   "series_nom": "FruitVille",
+   "titre": "FruitVille — Épisode 5 : La Goutte de Joie (Saison 1)",
+   "duree_s": 68,
+   "episode": 5,
+   "saison": 1,
+   "type": "épisode",
+   "reseaux": {
+    "youtube": {
+     "etat": "publie",
+     "date": "2026-09-17T15:00:20",
+     "vues": 2,
+     "duree_s": 68,
+     "url": "https://www.youtube.com/watch?v=78BVkxjC9Yc",
+     "titre": "FruitVille — Épisode 5 : La Goutte de Joie (Saison 1)"
+    },
+    "tiktok": {
+     "etat": "publie",
+     "date": null
+    },
+    "instagram": {
+     "etat": "publie",
+     "date": null
+    },
+    "facebook": {
+     "etat": "non_suivi"
+    }
+   }
+  },
+  {
+   "serie": "fruitville",
+   "series_nom": "FruitVille",
+   "titre": "FruitVille — Épisode 4 : Le Choix de Farah (Saison 1)",
+   "duree_s": 72,
+   "episode": 4,
+   "saison": 1,
+   "type": "épisode",
+   "reseaux": {
+    "youtube": {
+     "etat": "publie",
+     "date": "2026-09-16T15:00:27",
+     "vues": 1,
+     "duree_s": 72,
+     "url": "https://www.youtube.com/watch?v=N5nJnd7tTBg",
+     "titre": "FruitVille — Épisode 4 : Le Choix de Farah (Saison 1)"
+    },
+    "tiktok": {
+     "etat": "publie",
+     "date": null
+    },
+    "instagram": {
+     "etat": "publie",
+     "date": null
+    },
+    "facebook": {
+     "etat": "non_suivi"
+    }
+   }
+  },
+  {
+   "serie": "fruitville",
+   "series_nom": "FruitVille",
+   "titre": "FruitVille — Épisode 3 : Le Mystère de la Serre (Saison 1)",
+   "duree_s": 74,
+   "episode": 3,
+   "saison": 1,
+   "type": "épisode",
+   "reseaux": {
+    "youtube": {
+     "etat": "publie",
+     "date": "2026-09-15T15:00:29",
+     "vues": 1,
+     "duree_s": 74,
+     "url": "https://www.youtube.com/watch?v=94u1iDhfM2A",
+     "titre": "FruitVille — Épisode 3 : Le Mystère de la Serre (Saison 1)"
+    },
+    "tiktok": {
+     "etat": "publie",
+     "date": null
+    },
+    "instagram": {
+     "etat": "publie",
+     "date": null
+    },
+    "facebook": {
+     "etat": "non_suivi"
+    }
+   }
+  },
+  {
+   "serie": "fruitville",
+   "series_nom": "FruitVille",
+   "titre": "FruitVille — Épisode 2 : La Piste de la Mini-Voiture (Saison 1)",
+   "duree_s": 67,
+   "episode": 2,
+   "saison": 1,
+   "type": "épisode",
+   "reseaux": {
+    "youtube": {
+     "etat": "publie",
+     "date": "2026-09-14T15:00:33",
+     "vues": 1,
+     "duree_s": 67,
+     "url": "https://www.youtube.com/watch?v=FwrW4kSVtyU",
+     "titre": "FruitVille — Épisode 2 : La Piste de la Mini-Voiture (Saison 1)"
+    },
+    "tiktok": {
+     "etat": "publie",
+     "date": null
+    },
+    "instagram": {
+     "etat": "publie",
+     "date": null
+    },
+    "facebook": {
+     "etat": "non_suivi"
+    }
+   }
+  },
+  {
+   "serie": "fruitville",
+   "series_nom": "FruitVille",
+   "titre": "FruitVille — Épisode 1 : Le Sirop Disparu (Saison 1)",
+   "duree_s": 65,
+   "episode": 1,
+   "saison": 1,
+   "type": "épisode",
+   "reseaux": {
+    "youtube": {
+     "etat": "publie",
+     "date": "2026-09-13T15:00:11",
+     "vues": 2,
+     "duree_s": 65,
+     "url": "https://www.youtube.com/watch?v=9p4_dzdCl3E",
+     "titre": "FruitVille — Épisode 1 : Le Sirop Disparu (Saison 1)"
+    },
+    "tiktok": {
+     "etat": "publie",
+     "date": null
+    },
+    "instagram": {
+     "etat": "publie",
+     "date": null
+    },
+    "facebook": {
+     "etat": "non_suivi"
+    }
+   }
+  },
+  {
+   "serie": "fruitville",
+   "series_nom": "FruitVille",
+   "titre": "FruitVille — Saison 2 complète (les 5 épisodes)",
+   "duree_s": 375,
+   "episode": null,
+   "saison": 2,
+   "type": "compilation",
+   "reseaux": {
+    "youtube": {
+     "etat": "publie",
+     "date": "2026-09-12T19:21:09",
+     "vues": 5,
+     "duree_s": 375,
+     "url": "https://www.youtube.com/watch?v=h-Cwh27WG1A",
+     "titre": "FruitVille — Saison 2 complète (les 5 épisodes)"
+    },
+    "tiktok": {
+     "etat": "non_suivi"
+    },
+    "instagram": {
+     "etat": "non_suivi"
+    },
+    "facebook": {
+     "etat": "non_suivi"
+    }
+   }
+  },
+  {
+   "serie": "fruitville",
+   "series_nom": "FruitVille",
+   "titre": "FruitVille — Saison 1 complète (les 6 épisodes)",
+   "duree_s": 436,
+   "episode": null,
+   "saison": 1,
+   "type": "compilation",
+   "reseaux": {
+    "youtube": {
+     "etat": "publie",
+     "date": "2026-09-12T17:47:04",
+     "vues": 13,
+     "duree_s": 436,
+     "url": "https://www.youtube.com/watch?v=Z2D8NN1r_IQ",
+     "titre": "FruitVille — Saison 1 complète (les 6 épisodes)"
+    },
+    "tiktok": {
+     "etat": "non_suivi"
+    },
+    "instagram": {
+     "etat": "non_suivi"
+    },
+    "facebook": {
+     "etat": "non_suivi"
+    }
+   }
+  }
+ ]
+}
